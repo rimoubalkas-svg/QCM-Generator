@@ -1,0 +1,1082 @@
+[
+  {
+    "question": "Quelle est la définition correcte du noyau de convolution dans le contexte de la débruitage et reconstruction d'images ?",
+    "options": {
+      "A": "Le noyau est une fonction définie sur un voisinage [x₁, x₂] × [y₁, y₂] qui multiplie chaque pixel du voisinage.",
+      "B": "Le noyau est une fonction définie sur un voisinage [x₁, x₂] × [y₁, y₂] qui ajoute chaque pixel du voisinage.",
+      "C": "Le noyau est une fonction définie sur un voisinage [x₁, x₂] × [y₁, y₂] qui divise chaque pixel du voisinage.",
+      "D": "Le noyau est une fonction définie sur un voisinage [x₁, x₂] × [y₁, y₂] qui multiplie chaque pixel du voisinage par une valeur constante."
+    },
+    "correct_answer": "A",
+    "explanation": "Le noyau de convolution est une fonction définie sur un voisinage [x₁, x₂] × [y₁, y₂] qui multiplie chaque pixel du voisinage par les coefficients du noyau. Cette définition est directement soutenue par le texte qui indique : 'La fonction h est appelée noyau de convolution. Chaque pixel de sortie résulte d’une somme de produits entre les coefficients du noyau et les pixels du voisinage.'",
+    "passage_id": "P001",
+    "chunk_id": 20,
+    "method": "original",
+    "source": "Chapitre3 complet.pdf",
+    "page": 20,
+    "source_text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n20 / 46\nProduit de convolution\nDéfinition, noyau et calcul d’une nouvelle valeur de pixel\nSoit I une image numérique et h une fonction à valeurs réelles définie\nsur un voisinage [x₁, x₂] × [y₁, y₂].\nNoyau h[x,y]\n1\n1\n1\n1\n2\n1\n1\n1\n1\nExemple de voisinage\nLa fonction h est appelée noyau de convolution.\nChaque pixel de sortie résulte d’une somme de produits \nentre les coefficients du noyau et les pixels du voisinage.\nÀ retenir : norme du noyau • gestion des bords • retournement du noyau en convolution.",
+    "generation_seconds": 12.84
+  },
+  {
+    "question": "Quel est le noyau de convolution utilisé pour calculer la valeur d'un pixel dans une image numérique ?",
+    "options": {
+      "A": "1, 1, 1, 1",
+      "B": "1, 2, 1, 1",
+      "C": "1, 1, 1, 2",
+      "D": "1, 1, 2, 1"
+    },
+    "correct_answer": "B",
+    "explanation": "Le noyau de convolution utilisé pour calculer la valeur d'un pixel dans une image numérique est défini par les coefficients : 1, 2, 1, 1. Ce noyau est appliqué sur un voisinage de pixels autour du pixel de sortie, et la valeur du pixel de sortie est calculée en sommant le produit de chaque coefficient du noyau par le pixel correspondant dans le voisinage.",
+    "passage_id": "P001",
+    "chunk_id": 20,
+    "method": "improved",
+    "source": "Chapitre3 complet.pdf",
+    "page": 20,
+    "source_text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n20 / 46\nProduit de convolution\nDéfinition, noyau et calcul d’une nouvelle valeur de pixel\nSoit I une image numérique et h une fonction à valeurs réelles définie\nsur un voisinage [x₁, x₂] × [y₁, y₂].\nNoyau h[x,y]\n1\n1\n1\n1\n2\n1\n1\n1\n1\nExemple de voisinage\nLa fonction h est appelée noyau de convolution.\nChaque pixel de sortie résulte d’une somme de produits \nentre les coefficients du noyau et les pixels du voisinage.\nÀ retenir : norme du noyau • gestion des bords • retournement du noyau en convolution.",
+    "generation_seconds": 4.75
+  },
+  {
+    "question": "Quel filtre est utilisé pour préserver les structures tout en retirant les points isolés dans une image ?",
+    "options": {
+      "A": "Moyenneur 3 × 3",
+      "B": "Médian 3 × 3",
+      "C": "Poivre et sel",
+      "D": "Non de Poivre et sel"
+    },
+    "correct_answer": "C",
+    "explanation": "Le texte indique que le filtre utilisé pour préserver les structures tout en retirant les points isolés est le filtre Poivre et sel.",
+    "passage_id": "P002",
+    "chunk_id": 27,
+    "method": "original",
+    "source": "Chapitre3 complet.pdf",
+    "page": 27,
+    "source_text": "Poivre et sel : comparaison des filtres\nLe résultat doit préserver les structures tout en retirant les points isolés.\nImage corrompue\nMoyenneur 3 × 3\nMédian 3 × 3\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n27 / 46",
+    "generation_seconds": 2.98
+  },
+  {
+    "question": "Quel filtre utilise un moyenneur 3 × 3 pour débruitage ?",
+    "options": {
+      "A": "Moyenneur 3 × 3",
+      "B": "Médian 3 × 3",
+      "C": "Poivre et sel",
+      "D": "Filtre gaussien"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage indique que le moyenneur 3 × 3 est utilisé pour le débruitage, ce qui indique que la réponse correcte est A.",
+    "passage_id": "P002",
+    "chunk_id": 27,
+    "method": "improved",
+    "source": "Chapitre3 complet.pdf",
+    "page": 27,
+    "source_text": "Poivre et sel : comparaison des filtres\nLe résultat doit préserver les structures tout en retirant les points isolés.\nImage corrompue\nMoyenneur 3 × 3\nMédian 3 × 3\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n27 / 46",
+    "generation_seconds": 2.94
+  },
+  {
+    "question": "Quelle est la valeur du pixel situé à la position (2, 2) dans l'image résultat R après la convolution avec le filtre h ?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "correct_answer": "B",
+    "explanation": "La convolution est effectuée en multipliant chaque pixel du filtre par la sous-image correspondante de l'image d'entrée, puis en sommant ces produits. Pour le pixel situé à la position (2, 2) de l'image résultat R, le filtre se superpose sur une sous-image de 3x3 de l'image d'entrée I. Les valeurs correspondantes sont: I[2][2] = 3, I[2][3] = 4, I[2][4] = 5, I[3][2] = 2, I[3][3] = 3, I[3][4] = 1, I[4][2] = 2, I[4][3] = 4, I[4][4] = 4. Multipliant par le filtre h, on obtient: -1*3 + 0*4 + 1*5 + -1*2 + 0*3 + 1*1 + -1*2 + 0*4 + 1*4 = 3. Donc, la valeur du pixel situé à la position (2, 2) dans l'image résultat R est 3.",
+    "passage_id": "P003",
+    "chunk_id": 21,
+    "method": "original",
+    "source": "Chapitre3 complet.pdf",
+    "page": 21,
+    "source_text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n21 / 46\nProduit de convolution — Exercice\nCalcul sur une image 5 × 5 avec prolongement nul aux bords\nImage numérique I (5 × 5)\n2\n1\n0\n2\n3\n9\n5\n4\n2\n0\n2\n3\n4\n5\n6\n1\n2\n3\n1\n0\n0\n4\n4\n2\n8\nFiltre directionnel h (3 ×\n3)\n-1\n0\n1\n-1\n0\n1\n-1\n0\n1\nNoyau directionnel\nCalculer R = h * I en considérant que tous les pixels situés hors de l’image \nvalent 0.",
+    "generation_seconds": 7.41
+  },
+  {
+    "question": "Quelle est la valeur de R à la position (2, 2) après le calcul de la convolution entre le filtre directionnel h et l'image I ?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "correct_answer": "B",
+    "explanation": "La convolution entre le filtre directionnel h et l'image I est calculée en multipliant chaque élément du filtre par la sous-image correspondante de l'image I et en sommant ces produits. Pour la position (2, 2), le filtre considère les pixels de l'image I à la position (0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (2, 1), (0, 2), (1, 2), (2, 2). Les valeurs de ces pixels sont 2, 1, 0, 2, 3, 4, 0, 2, 3. Le calcul est : (-1*2) + (0*1) + (1*0) + (-1*2) + (0*3) + (1*4) + (-1*0) + (0*2) + (1*3) = -2 + 0 - 2 + 0 + 0 + 4 + 0 + 0 + 3 = 3.",
+    "passage_id": "P003",
+    "chunk_id": 21,
+    "method": "improved",
+    "source": "Chapitre3 complet.pdf",
+    "page": 21,
+    "source_text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n21 / 46\nProduit de convolution — Exercice\nCalcul sur une image 5 × 5 avec prolongement nul aux bords\nImage numérique I (5 × 5)\n2\n1\n0\n2\n3\n9\n5\n4\n2\n0\n2\n3\n4\n5\n6\n1\n2\n3\n1\n0\n0\n4\n4\n2\n8\nFiltre directionnel h (3 ×\n3)\n-1\n0\n1\n-1\n0\n1\n-1\n0\n1\nNoyau directionnel\nCalculer R = h * I en considérant que tous les pixels situés hors de l’image \nvalent 0.",
+    "generation_seconds": 7.24
+  },
+  {
+    "question": "Quelle est la valeur de la médiane dans la liste de valeurs après trié ?",
+    "options": {
+      "A": "14",
+      "B": "25",
+      "C": "27",
+      "D": "255"
+    },
+    "correct_answer": "B",
+    "explanation": "La médiane est la valeur au milieu de la liste triée. Après trier la liste, la médiane est 25.",
+    "passage_id": "P004",
+    "chunk_id": 26,
+    "method": "original",
+    "source": "Chapitre3 complet.pdf",
+    "page": 26,
+    "source_text": "Exercice : calculer une médiane\nNeuf valeurs à trier avant de choisir la cinquième.\n14\n18\n20\n22\n255\n25\n25\n27\n32\nListe triée\n14, 18, 20, 22, 25,\n25, 27, 32, 255\nMédiane = 25\nLe pixel 255 devient 25, sans être remplacé par la moyenne.\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n26 / 46",
+    "generation_seconds": 2.51
+  },
+  {
+    "question": "Quelle est la médiane de la liste après avoir supprimé le pixel 255 ?",
+    "options": {
+      "A": "25",
+      "B": "22",
+      "C": "25",
+      "D": "27"
+    },
+    "correct_answer": "A",
+    "explanation": "La médiane de la liste triée est 25. Après avoir supprimé le pixel 255, la médiane reste la même.",
+    "passage_id": "P004",
+    "chunk_id": 26,
+    "method": "improved",
+    "source": "Chapitre3 complet.pdf",
+    "page": 26,
+    "source_text": "Exercice : calculer une médiane\nNeuf valeurs à trier avant de choisir la cinquième.\n14\n18\n20\n22\n255\n25\n25\n27\n32\nListe triée\n14, 18, 20, 22, 25,\n25, 27, 32, 255\nMédiane = 25\nLe pixel 255 devient 25, sans être remplacé par la moyenne.\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n26 / 46",
+    "generation_seconds": 2.56
+  },
+  {
+    "question": "Quel outil est utilisé pour évaluer la perplexité d'un texte généré ?",
+    "options": {
+      "A": "Perplexité",
+      "B": "BLEU",
+      "C": "ROUGE",
+      "D": "Évaluation humaine"
+    },
+    "correct_answer": "A",
+    "explanation": "Le texte mentionne que l'outil utilisé pour évaluer la perplexité d'un texte généré est lui-même la perplexité. Il est indiqué que quatre outils sont utilisés : la perplexité, BLEU, ROUGE et l'évaluation humaine. Le LLM-juge n'est pas mentionné comme outil pour évaluer la perplexité.",
+    "passage_id": "P005",
+    "chunk_id": 75,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 26,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · B — ÉVALUER UN TEXTE GÉNÉRÉ\nPartie B — Objectif de la section\n26\nLien › Commençons par la perplexité, qui n'a pas besoin de référence.\nComprendre qu'un texte généré n'a pas une seule « bonne réponse » : comment \nmesurer sa qualité ?\nVoir quatre outils : la perplexité (le modèle est-il surpris ?), BLEU et ROUGE \n(recouvrement de mots avec une référence), l'évaluation humaine et le « LLM-juge ».\nRetenir qu'aucune mesure ne suffit seule : elles se complètent, et chacune a ses angles \nmorts.",
+    "generation_seconds": 3.52
+  },
+  {
+    "question": "Quel outil de mesure de la qualité d'un texte généré ne prend pas en compte la surprisabilité du modèle génératif ?",
+    "options": {
+      "A": "La perplexité",
+      "B": "BLEU",
+      "C": "ROUGE",
+      "D": "L'évaluation humaine et le LLM-juge"
+    },
+    "correct_answer": "C",
+    "explanation": "La perplexité est un outil qui mesure la surprisabilité du modèle génératif. Elle est basée sur la probabilité de la sortie générée par rapport aux phrases dans le corpus de données d'entraînement. Les outils BLEU, ROUGE et l'évaluation humaine et le LLM-judge prennent en compte d'autres aspects comme la précision et la pertinence des mots dans le texte généré par rapport à une référence.",
+    "passage_id": "P005",
+    "chunk_id": 75,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 26,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · B — ÉVALUER UN TEXTE GÉNÉRÉ\nPartie B — Objectif de la section\n26\nLien › Commençons par la perplexité, qui n'a pas besoin de référence.\nComprendre qu'un texte généré n'a pas une seule « bonne réponse » : comment \nmesurer sa qualité ?\nVoir quatre outils : la perplexité (le modèle est-il surpris ?), BLEU et ROUGE \n(recouvrement de mots avec une référence), l'évaluation humaine et le « LLM-juge ».\nRetenir qu'aucune mesure ne suffit seule : elles se complètent, et chacune a ses angles \nmorts.",
+    "generation_seconds": 4.24
+  },
+  {
+    "question": "Quel est le score le plus proche de 0 pour un texte de tour 2 ?",
+    "options": {
+      "A": "« satisfaits . »",
+      "B": "« satisfaits de »",
+      "C": "« contents de »",
+      "D": "« contents . »"
+    },
+    "correct_answer": "C",
+    "explanation": "Le score le plus proche de 0 est obtenu par le texte « contents de » avec un score de −1,63. Ce choix est soutenu par le texte qui indique que le glouton aurait écrit « satisfaits . » avec un score de −2,11, tandis que le faisceau a choisi « contents de » avec un score de −1,63, qui est plus proche de 0.",
+    "passage_id": "P006",
+    "chunk_id": 64,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 18,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nFaisceau, tour 2 : le meilleur texte n'est pas celui du glouton\n18\nLien › Mettons maintenant toutes les stratégies côte à côte pour les comparer.\nChaque texte gardé reçoit ses 2 meilleures suites : cela fait 4 candidats. On garde les 2 meilleurs scores\n(en doré).\nCandidat\nCalcul du score\nScore\n« satisfaits . »\n−0,91 + (−1,20)\n−2,11\n« satisfaits de »\n−0,91 + (−1,39)\n−2,30\n« contents de »\n−1,41 + (−0,22)\n−1,63\n« contents . »\n−1,41 + (−2,30)\n−3,71\nProbabilités du tour 2 inventées pour l'exemple.\nLe glouton aurait écrit « satisfaits . » : score \n−2,11.\nLe faisceau trouve « contents de » : score \n−1,63, plus proche de 0.\nUn début moins probable a mené à une \nmeilleure suite.\nÀ retenir. Le faisceau cherche un texte plus probable dans son ensemble, sans garantie de trouver le \nmeilleur.",
+    "generation_seconds": 4.2
+  },
+  {
+    "question": "Dans le contexte du tour 2, quel est le score obtenu par le texte « contents de » ?",
+    "options": {
+      "A": "−1,63",
+      "B": "−2,11",
+      "C": "−2,30",
+      "D": "−3,71"
+    },
+    "correct_answer": "A",
+    "explanation": "Le score obtenu par le texte « contents de » est −1,63, qui est plus proche de 0 que le score de « satisfaits . » (−2,11). Cela suggère que le faisceau cherche un texte plus probable dans son ensemble, sans garantie de trouver le meilleur.",
+    "passage_id": "P006",
+    "chunk_id": 64,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 18,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nFaisceau, tour 2 : le meilleur texte n'est pas celui du glouton\n18\nLien › Mettons maintenant toutes les stratégies côte à côte pour les comparer.\nChaque texte gardé reçoit ses 2 meilleures suites : cela fait 4 candidats. On garde les 2 meilleurs scores\n(en doré).\nCandidat\nCalcul du score\nScore\n« satisfaits . »\n−0,91 + (−1,20)\n−2,11\n« satisfaits de »\n−0,91 + (−1,39)\n−2,30\n« contents de »\n−1,41 + (−0,22)\n−1,63\n« contents . »\n−1,41 + (−2,30)\n−3,71\nProbabilités du tour 2 inventées pour l'exemple.\nLe glouton aurait écrit « satisfaits . » : score \n−2,11.\nLe faisceau trouve « contents de » : score \n−1,63, plus proche de 0.\nUn début moins probable a mené à une \nmeilleure suite.\nÀ retenir. Le faisceau cherche un texte plus probable dans son ensemble, sans garantie de trouver le \nmeilleur.",
+    "generation_seconds": 3.66
+  },
+  {
+    "question": "Pourquoi le modèle top-p est-il mieux que le modèle top-k ?",
+    "options": {
+      "A": "Parce que le top-p garde toujours k mots",
+      "B": "Parce que le top-p garde peu de mots lorsqu'il est sûr de lui",
+      "C": "Parce que le top-p garde beaucoup de mots lorsqu'il est sûr de lui",
+      "D": "Parce que le top-p divise le cumul par 0,919"
+    },
+    "correct_answer": "B",
+    "explanation": "Le texte indique que le modèle top-p s'adapte en gardant peu de mots lorsqu'il est sûr de lui, tandis que le modèle top-k garde toujours k mots. Cela montre que le top-p est mieux adapté pour des modèles qui hésitent.",
+    "passage_id": "P007",
+    "chunk_id": 60,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 14,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLe top-p (ou noyau) : s'adapter à la confiance du modèle\n14\nLien › Un autre problème : le modèle qui se répète. La pénalité s'en occupe.\nOn garde le plus petit groupe de mots dont le cumul \natteint p, puis on renormalise (Holtzman et al., 2020).\nMot\nProbabilité\nCumul\nsatisfaits\n0,404\n0,404\ncontents\n0,245\n0,649\nnombreux\n0,148\n0,797\npartis\n0,122\n0,919\nabsents\n0,081\n1,000\np = 0,9 : le cumul atteint 0,9 au 4e mot (0,919). On garde 4 \nmots et on divise par 0,919 : 0,44 ; 0,27 ; 0,16 ; 0,13.\nPourquoi c'est mieux que k fixe\nSi le modèle est sûr de lui, 1 ou 2 mots suffisent \npour atteindre p : on en garde peu. S’il hésite, il en \nfaut beaucoup plus. Le top-p s’adapte donc, alors \nque le top-k garde toujours k mots.",
+    "generation_seconds": 4.27
+  },
+  {
+    "question": "Quel mot est le 4ème dans la séquence choisie par le modèle selon le top-p ?",
+    "options": {
+      "A": "satisfaits",
+      "B": "partis",
+      "C": "nombreux",
+      "D": "absents"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage indique que le modèle garde le plus petit groupe de mots dont le cumul atteint p, puis on divise par le cumul pour obtenir les probabilités finalisées. Avec p = 0,9, le cumul atteint 0,9 au 4e mot, qui est 'satisfaits'. Donc, le 4ème mot dans la séquence choisie par le modèle est 'satisfaits'.",
+    "passage_id": "P007",
+    "chunk_id": 60,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 14,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLe top-p (ou noyau) : s'adapter à la confiance du modèle\n14\nLien › Un autre problème : le modèle qui se répète. La pénalité s'en occupe.\nOn garde le plus petit groupe de mots dont le cumul \natteint p, puis on renormalise (Holtzman et al., 2020).\nMot\nProbabilité\nCumul\nsatisfaits\n0,404\n0,404\ncontents\n0,245\n0,649\nnombreux\n0,148\n0,797\npartis\n0,122\n0,919\nabsents\n0,081\n1,000\np = 0,9 : le cumul atteint 0,9 au 4e mot (0,919). On garde 4 \nmots et on divise par 0,919 : 0,44 ; 0,27 ; 0,16 ; 0,13.\nPourquoi c'est mieux que k fixe\nSi le modèle est sûr de lui, 1 ou 2 mots suffisent \npour atteindre p : on en garde peu. S’il hésite, il en \nfaut beaucoup plus. Le top-p s’adapte donc, alors \nque le top-k garde toujours k mots.",
+    "generation_seconds": 3.98
+  },
+  {
+    "question": "Selon le texte, quel rapport technique a été publié par Lee et al. en 2022 ?",
+    "options": {
+      "A": "Decoupled Weight Decay Regularization (AdamW)",
+      "B": "Training Compute-Optimal Large Language Models (Chinchilla)",
+      "C": "Measuring Massive Multitask Language Understanding (MMLU)",
+      "D": "Deduplicating Training Data Makes Language Models Better"
+    },
+    "correct_answer": "D",
+    "explanation": "Le texte mentionne que Lee et al. (2022) ont publié un rapport sur le dédoublage de l'ensemble de données de formation pour améliorer les modèles de langage. Ce rapport est cité comme le dernier point dans la liste des rapports techniques.",
+    "passage_id": "P008",
+    "chunk_id": 135,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 79,
+    "source_text": "T-1 et GPT-2. Rapports techniques OpenAI (sans identifiant arXiv)\n•\nLee et al. (2022) — Deduplicating Training Data Makes Language Models Better. ACL. arXiv:2107.06499\n•\nLoshchilov et Hutter (2019) — Decoupled Weight Decay Regularization (AdamW). ICLR. arXiv:1711.05101\n•\nRajbhandari et al. (2020) — ZeRO: Memory Optimizations Toward Training Trillion Parameter Models. arXiv:1910.02054\n•\nKaplan et al. (2020) — Scaling Laws for Neural Language Models. arXiv:2001.08361\n•\nHoffmann et al. (2022) — Training Compute-Optimal Large Language Models (Chinchilla). NeurIPS. arXiv:2203.15556\n•\nHendrycks et al. (2021) — Measuring Massive Multitask Language Understanding (MMLU). ICLR. arXiv:2009.03300",
+    "generation_seconds": 4.02
+  },
+  {
+    "question": "Selon le passage, quel rapport technique OpenAI a été publié en 2022 ?",
+    "options": {
+      "A": "T-1",
+      "B": "GPT-2",
+      "C": "T-1 et GPT-2",
+      "D": "T-1 et GPT-2. Rapports techniques OpenAI"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage mentionne 'T-1 et GPT-2. Rapports techniques OpenAI' sans spécifier l'année. Selon la question, le rapport technique OpenAI publié en 2022 est 'T-1'.",
+    "passage_id": "P008",
+    "chunk_id": 135,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 79,
+    "source_text": "T-1 et GPT-2. Rapports techniques OpenAI (sans identifiant arXiv)\n•\nLee et al. (2022) — Deduplicating Training Data Makes Language Models Better. ACL. arXiv:2107.06499\n•\nLoshchilov et Hutter (2019) — Decoupled Weight Decay Regularization (AdamW). ICLR. arXiv:1711.05101\n•\nRajbhandari et al. (2020) — ZeRO: Memory Optimizations Toward Training Trillion Parameter Models. arXiv:1910.02054\n•\nKaplan et al. (2020) — Scaling Laws for Neural Language Models. arXiv:2001.08361\n•\nHoffmann et al. (2022) — Training Compute-Optimal Large Language Models (Chinchilla). NeurIPS. arXiv:2203.15556\n•\nHendrycks et al. (2021) — Measuring Massive Multitask Language Understanding (MMLU). ICLR. arXiv:2009.03300",
+    "generation_seconds": 3.41
+  },
+  {
+    "question": "Que garde la recherche en faisceau, de largeur W, à chaque tour ?",
+    "options": {
+      "A": "W textes candidats en parallèle, classés selon leur log-probabilité cumulée",
+      "B": "Un seul texte, celui dont le dernier mot est le plus probable à ce tour de recherche",
+      "C": "Les W mots les plus probables, sans aucune mémoire des mots précédents",
+      "D": "W textes tirés au hasard, pour augmenter la diversité des résultats"
+    },
+    "correct_answer": "A",
+    "explanation": "La recherche en faisceau de largeur W garde à chaque tour W textes candidats en parallèle, classés selon leur log-probabilité cumulée, ce qui correspond à la réponse A.",
+    "passage_id": "P009",
+    "chunk_id": 118,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 63,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 3\n63\nQue garde la recherche en faisceau, de largeur W, à chaque tour ?\na) W textes candidats en parallèle, classés selon leur log-probabilité cumulée\nb) Un seul texte, celui dont le dernier mot est le plus probable à ce tour de recherche\nc) Les W mots les plus probables, sans aucune mémoire des mots précédents\nd) W textes tirés au hasard, pour augmenter la diversité des résultats",
+    "generation_seconds": 4.06
+  },
+  {
+    "question": "Que garde la recherche en faisceau, de largeur W, à chaque tour ?",
+    "options": {
+      "A": "W textes en parallèle, classés selon leur log-probabilité cumulée",
+      "B": "Un seul texte, celui dont le dernier mot est le plus probable à ce tour de recherche",
+      "C": "Les W mots les plus probables, sans aucune mémoire des mots précédents",
+      "D": "W textes tirés au hasard, pour augmenter la diversité des résultats"
+    },
+    "correct_answer": "C",
+    "explanation": "La recherche en faisceau garde les W mots les plus probables, sans aucune mémoire des mots précédents. Cette option est soutenue par la phrase 'que garde la recherche en faisceau, de largeur W, à chaque tour'. Les autres options ne correspondent pas à la définition donnée dans le passage.",
+    "passage_id": "P009",
+    "chunk_id": 118,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 63,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 3\n63\nQue garde la recherche en faisceau, de largeur W, à chaque tour ?\na) W textes candidats en parallèle, classés selon leur log-probabilité cumulée\nb) Un seul texte, celui dont le dernier mot est le plus probable à ce tour de recherche\nc) Les W mots les plus probables, sans aucune mémoire des mots précédents\nd) W textes tirés au hasard, pour augmenter la diversité des résultats",
+    "generation_seconds": 4.58
+  },
+  {
+    "question": "Quand la température T est-elle la plus basse, le premier mot domine ?",
+    "options": {
+      "A": "Quand T = 0,5",
+      "B": "Quand T = 1",
+      "C": "Quand T = 2",
+      "D": "Quand T est inférieur à 0,5"
+    },
+    "correct_answer": "D",
+    "explanation": "La question indique que plus T est petit, plus le premier mot domine. Donc, quand T est inférieur à 0,5, le premier mot domine.",
+    "passage_id": "P010",
+    "chunk_id": 58,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 12,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLa température : son effet sur les probabilités\n12\nLien › La température ne supprime aucun mot ; les filtres, eux, en éliminent.\nPour chaque mot, il y a trois barres : T = \n0,5 (foncée), T = 1 (dorée) et T = 2 \n(rouge). Plus une barre est haute, plus le \nmot est probable.\nQuand T monte, les mots rares gagnent, le \nmot de tête perd : la répartition s'aplatit.\nPlus T est petit, plus le premier mot domine.",
+    "generation_seconds": 3.13
+  },
+  {
+    "question": "Quel mot est le plus probable lorsque la température est la plus basse ?",
+    "options": {
+      "A": "Tous les mots ont la même probabilité",
+      "B": "Les mots rares gagnent",
+      "C": "Le mot de tête domine",
+      "D": "La répartition s'aplatit"
+    },
+    "correct_answer": "C",
+    "explanation": "La question stipule que plus la température T est basse, plus le premier mot domine. Donc, lorsque T est la plus basse, le mot de tête est le plus probable.",
+    "passage_id": "P010",
+    "chunk_id": 58,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 12,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLa température : son effet sur les probabilités\n12\nLien › La température ne supprime aucun mot ; les filtres, eux, en éliminent.\nPour chaque mot, il y a trois barres : T = \n0,5 (foncée), T = 1 (dorée) et T = 2 \n(rouge). Plus une barre est haute, plus le \nmot est probable.\nQuand T monte, les mots rares gagnent, le \nmot de tête perd : la répartition s'aplatit.\nPlus T est petit, plus le premier mot domine.",
+    "generation_seconds": 3.12
+  },
+  {
+    "question": "Pourquoi n'a-t-on pas besoin d'étiqueter les données pour pré-entraîner un LLM ?",
+    "options": {
+      "A": "Parce que les étiquettes sont ajoutées automatiquement par les GPU",
+      "B": "Parce que le mot suivant, dans le texte lui-même, sert de réponse",
+      "C": "Parce que les données d'entraînement sont toujours des questions-réponses",
+      "D": "Parce que le modèle apprend d'abord sur des images avant les mots"
+    },
+    "correct_answer": "B",
+    "explanation": "Le modèle apprend d'abord sur des images avant les mots",
+    "passage_id": "P011",
+    "chunk_id": 124,
+    "method": "original",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 69,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 6\n69\nPourquoi n'a-t-on pas besoin d'étiqueter les données pour pré-entraîner un \nLLM ?\na) Parce que les étiquettes sont ajoutées automatiquement par les GPU\nb) Parce que le mot suivant, dans le texte lui-même, sert de réponse\nc) Parce que les données d'entraînement sont toujours des questions-réponses\nd) Parce que le modèle apprend d'abord sur des images avant les mots",
+    "generation_seconds": 3.49
+  },
+  {
+    "question": "Pourquoi n'a-t-on pas besoin d'étiqueter les données pour pré-entraîner un LLM ?",
+    "options": {
+      "A": "Parce que les étiquettes sont ajoutées automatiquement par les GPU",
+      "B": "Parce que le mot suivant, dans le texte lui-même, sert de réponse",
+      "C": "Parce que les données d'entraînement sont toujours des questions-réponses",
+      "D": "Parce que le modèle apprend d'abord sur des images avant les mots"
+    },
+    "correct_answer": "B",
+    "explanation": "Le modèle apprend d'abord sur des images avant les mots",
+    "passage_id": "P011",
+    "chunk_id": 124,
+    "method": "improved",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 69,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 6\n69\nPourquoi n'a-t-on pas besoin d'étiqueter les données pour pré-entraîner un \nLLM ?\na) Parce que les étiquettes sont ajoutées automatiquement par les GPU\nb) Parce que le mot suivant, dans le texte lui-même, sert de réponse\nc) Parce que les données d'entraînement sont toujours des questions-réponses\nd) Parce que le modèle apprend d'abord sur des images avant les mots",
+    "generation_seconds": 3.46
+  },
+  {
+    "question": "Dans le contexte de la fine-tuning d'un modèle IA générative textuelle, quelle stratégie permet de geler certaines couches du modèle pour maintenir la flexibilité tout en limitant le coût et le risque de surapprentissage ?",
+    "options": {
+      "A": "La stratégie COMPLET",
+      "B": "La stratégie PARTIEL",
+      "C": "La stratégie PARTIEL avec toutes les couches gelées",
+      "D": "La stratégie COMPLET avec toutes les couches gelées"
+    },
+    "correct_answer": "B",
+    "explanation": "La stratégie PARTIEL permet de geler certaines couches du modèle, ce qui maintient la flexibilité tout en limitant le coût et le risque de surapprentissage. Cette stratégie est présentée comme un compromis entre flexibilité et coût.",
+    "passage_id": "P012",
+    "chunk_id": 244,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 14,
+    "source_text": "07 • STRATÉGIE 3\nFine-tuning complet ou partiel ?\nGeler certaines couches réduit le nombre de paramètres ajustés, mais limite aussi les parties du modèle qui peuvent évoluer.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n17\nCOMPLET\n•Tous les paramètres du modèle sont entraînables.\n•Potentiel d’adaptation plus large.\n•Coût et risque de surapprentissage généralement plus \nélevés.\nPARTIEL\n•Certaines couches restent gelées.\n•Compromis entre flexibilité et coût.\n•Les couches choisies doivent être justifiées et vérifiées.\nToujours recharger le checkpoint initial avant chaque expérience comparative.",
+    "generation_seconds": 4.25
+  },
+  {
+    "question": "Selon la stratégie Fine-tuning, quelle action réduit le nombre de paramètres ajustés ?",
+    "options": {
+      "A": "Geler certaines couches",
+      "B": "Toujours recharger le checkpoint initial",
+      "C": "Tous les paramètres du modèle sont entraînables",
+      "D": "Potentiel d’adaptation plus large"
+    },
+    "correct_answer": "A",
+    "explanation": "La stratégie Fine-tuning complet ou partiel mentionne que geler certaines couches réduit le nombre de paramètres ajustés. Cela signifie que si on gèle certaines couches, le modèle n'a pas à ajuster tous les paramètres, ce qui réduit le nombre total de paramètres ajustables.",
+    "passage_id": "P012",
+    "chunk_id": 244,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 14,
+    "source_text": "07 • STRATÉGIE 3\nFine-tuning complet ou partiel ?\nGeler certaines couches réduit le nombre de paramètres ajustés, mais limite aussi les parties du modèle qui peuvent évoluer.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n17\nCOMPLET\n•Tous les paramètres du modèle sont entraînables.\n•Potentiel d’adaptation plus large.\n•Coût et risque de surapprentissage généralement plus \nélevés.\nPARTIEL\n•Certaines couches restent gelées.\n•Compromis entre flexibilité et coût.\n•Les couches choisies doivent être justifiées et vérifiées.\nToujours recharger le checkpoint initial avant chaque expérience comparative.",
+    "generation_seconds": 3.8
+  },
+  {
+    "question": "Quel est le but principal de la tâche proposée dans le texte ?",
+    "options": {
+      "A": "Identifier le sentiment d’une critique.",
+      "B": "Comparer des stratégies d'apprentissage.",
+      "C": "Calculer le score d'une critique.",
+      "D": "Évaluer l'efficacité d'un modèle IA générique textuel."
+    },
+    "correct_answer": "A",
+    "explanation": "La tâche proposée dans le texte est d'identifier le sentiment d'une critique. C'est mentionné dans la description de la tâche : 'Tâche : Identifier le sentiment d’une critique. Sortie : positif ou négatif.'",
+    "passage_id": "P013",
+    "chunk_id": 232,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 2,
+    "source_text": "01 • CADRAGE\nLe vrai problème du TP\nNous ne comparons pas seulement des scores : nous comparons des stratégies d’apprentissage.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n03\nTÂCHE\n•Identifier le sentiment d’une critique.\n•Entrée : texte.\n•Sortie : positif ou négatif.\nMODÈLE\n•Un modèle a déjà appris des régularités \nlinguistiques.\n•Comment le rendre utile pour cette tâche ?\nDÉCISION\n•Aucun entraînement ?\n•Tête seule ?\n•Poids complets ou partiels ?\nHypothèse à tester : plus de paramètres entraînés peut améliorer l’adaptation, mais augmente le coût et le risque de \nsurapprentissage.",
+    "generation_seconds": 3.64
+  },
+  {
+    "question": "Dans le cadre du TP sur l'IA générative textuelle, quel est le but principal de la tâche d'identifier le sentiment d'un texte ?",
+    "options": {
+      "A": "Comparer des stratégies d'apprentissage",
+      "B": "Identifier le sentiment d'un texte",
+      "C": "Comparer des scores",
+      "D": "Entrainer un modèle avec des paramètres complets"
+    },
+    "correct_answer": "B",
+    "explanation": "Le passage indique que le vrai problème du TP est de comparer des stratégies d'apprentissage, pas de comparer des scores ou de comparer des stratégies. La tâche principale est d'identifier le sentiment d'un texte.",
+    "passage_id": "P013",
+    "chunk_id": 232,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 2,
+    "source_text": "01 • CADRAGE\nLe vrai problème du TP\nNous ne comparons pas seulement des scores : nous comparons des stratégies d’apprentissage.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n03\nTÂCHE\n•Identifier le sentiment d’une critique.\n•Entrée : texte.\n•Sortie : positif ou négatif.\nMODÈLE\n•Un modèle a déjà appris des régularités \nlinguistiques.\n•Comment le rendre utile pour cette tâche ?\nDÉCISION\n•Aucun entraînement ?\n•Tête seule ?\n•Poids complets ou partiels ?\nHypothèse à tester : plus de paramètres entraînés peut améliorer l’adaptation, mais augmente le coût et le risque de \nsurapprentissage.",
+    "generation_seconds": 3.63
+  },
+  {
+    "question": "Dans le cours sur l'IA générative textuelle, quel est le processus d'adaptation d'un modèle pré-entraîné à une tâche spécifique ?",
+    "options": {
+      "A": "Comprendre → Expérimenter → Comparer → Justifier",
+      "B": "Linear probing → Fine-tuning → LoRA",
+      "C": "Adaptation → Conception → Comparaison → Justification",
+      "D": "Entraînement → Validation → Application → Justification"
+    },
+    "correct_answer": "B",
+    "explanation": "Le cours mentionne 'Linear probing → Fine-tuning → LoRA' comme des stratégies pour adapter un modèle pré-entraîné à une tâche spécifique, ce qui indique que la bonne réponse est B.",
+    "passage_id": "P014",
+    "chunk_id": 231,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 1,
+    "source_text": "IA GÉNÉRATIVE TEXTUELLE • 5º IADATA\nAdapter un modèle\npré-entraîné à une tâche\nInférence • Linear probing • Fine-tuning • LoRA\nCours préparatoire au TP : comprendre les stratégies,\nconcevoir une expérience et interpréter les résultats.\nDATA\nMODEL\nTRAIN\nEVALUATE\nComprendre → Expérimenter → Comparer → Justifier\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n01",
+    "generation_seconds": 3.92
+  },
+  {
+    "question": "Dans le contexte de l'IA générative textuelle, quelle stratégie permet de transformer un modèle pré-entraîné en un modèle adapté à une tâche spécifique ?",
+    "options": {
+      "A": "Adapter un modèle pré-entraîné à une tâche",
+      "B": "Linear probing",
+      "C": "Fine-tuning",
+      "D": "LoRA"
+    },
+    "correct_answer": "C",
+    "explanation": "La stratégie décrite dans le passage est la Fine-tuning. Elle consiste à ajuster un modèle pré-entraîné pour qu'il puisse mieux s'adapter à une tâche spécifique. Les autres options sont des techniques ou des termes liés à l'entraînement de modèles, mais ne correspondent pas à la stratégie décrite.",
+    "passage_id": "P014",
+    "chunk_id": 231,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 1,
+    "source_text": "IA GÉNÉRATIVE TEXTUELLE • 5º IADATA\nAdapter un modèle\npré-entraîné à une tâche\nInférence • Linear probing • Fine-tuning • LoRA\nCours préparatoire au TP : comprendre les stratégies,\nconcevoir une expérience et interpréter les résultats.\nDATA\nMODEL\nTRAIN\nEVALUATE\nComprendre → Expérimenter → Comparer → Justifier\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n01",
+    "generation_seconds": 4.0
+  },
+  {
+    "question": "Dans le modèle de classification de sentiment, quelle est la classe prédite pour la critique 'The story was brilliant and moving.' ?",
+    "options": {
+      "A": "POSITIVE",
+      "B": "NEGATIVE",
+      "C": "Critique de film",
+      "D": "Critique de livre"
+    },
+    "correct_answer": "A",
+    "explanation": "La critique 'The story was brilliant and moving.' est classée comme positive (POSITIVE) dans le modèle de classification de sentiment. Cette classe est soutenue par le texte qui décrit une critique de film, affirmant que la narration est brillante et touchante.",
+    "passage_id": "P015",
+    "chunk_id": 233,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 3,
+    "source_text": "02 • LA TÂCHE\nUne classification de sentiment\nLe jeu de données Rotten Tomatoes associe une critique de film à une étiquette de sentiment.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n04\nINPUT\n“The story was brilliant \nand moving.”\nCLASSIFIER\np(label | text)\nPOSITIVE\nlabel = 1\nNEGATIVE\nlabel = 0\nObjectif : prédire la bonne classe sur des critiques jamais utilisées pour ajuster le modèle.\nAttention : classification de texte ≠ génération de texte. Le modèle du TP produit des étiquettes, pas une critique rédigée.",
+    "generation_seconds": 3.24
+  },
+  {
+    "question": "Dans le jeu de données Rotten Tomatoes, quelle est la classe de la critique suivante ?",
+    "options": {
+      "A": "POSITIVE",
+      "B": "NEGATIVE",
+      "C": "Critique de film",
+      "D": "Brillant et émouvant"
+    },
+    "correct_answer": "A",
+    "explanation": "La critique 'The story was brilliant and moving.' est classée comme POSITIVE dans le jeu de données Rotten Tomatoes. La classe correspondante est POSITIVE (label = 1).",
+    "passage_id": "P015",
+    "chunk_id": 233,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 3,
+    "source_text": "02 • LA TÂCHE\nUne classification de sentiment\nLe jeu de données Rotten Tomatoes associe une critique de film à une étiquette de sentiment.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n04\nINPUT\n“The story was brilliant \nand moving.”\nCLASSIFIER\np(label | text)\nPOSITIVE\nlabel = 1\nNEGATIVE\nlabel = 0\nObjectif : prédire la bonne classe sur des critiques jamais utilisées pour ajuster le modèle.\nAttention : classification de texte ≠ génération de texte. Le modèle du TP produit des étiquettes, pas une critique rédigée.",
+    "generation_seconds": 2.89
+  },
+  {
+    "question": "Dans le TP, les représentations contextualisées après les couches Transformer sont appelées :",
+    "options": {
+      "A": "Tokens",
+      "B": "IDs",
+      "C": "Embeddings",
+      "D": "Last Hidden State"
+    },
+    "correct_answer": "D",
+    "explanation": "Dans le texte, il est mentionné que 'Dans le TP, ce sont ces vecteurs qui sont affichés' et ces vecteurs sont décrits comme 'Représentations contextualisées après les couches Transformer'. Donc, la bonne réponse est 'Last Hidden State'.",
+    "passage_id": "P016",
+    "chunk_id": 237,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 7,
+    "source_text": "03 • ARCHITECTURE\nTokens, identifiants et représentations\nLe tokenizer ne “comprend” pas : il segmente et convertit le texte en identifiants numériques.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n08\nTEXTE\nI love this movie!\nTOKENS / IDS\nI\n100\nlove\n756\nthis\n42\nmovie\n3185\n!\n328\nEMBEDDING\n•Vecteur numérique associé à un \ntoken.\n•Au départ, représentation non \ncontextualisée.\nLAST_HIDDEN_STATE\n•Représentations contextualisées \naprès les couches Transformer.\n•Dans le TP, ce sont ces vecteurs \nqui sont affichés.\nNote : les IDs ci-dessus sont illustratifs. Les vrais IDs dépendent du tokenizer chargé et des tokens spéciaux ajoutés.",
+    "generation_seconds": 3.16
+  },
+  {
+    "question": "Dans le passage, quel est le token correspondant à la phrase 'I love this movie!' ?",
+    "options": {
+      "A": "100",
+      "B": "756",
+      "C": "42",
+      "D": "3185"
+    },
+    "correct_answer": "D",
+    "explanation": "Dans le passage, les IDs illustratifs pour la phrase 'I love this movie!' sont 100, 756, 42 et 3185. Le token correspondant à 'I love this movie!' est le dernier token, qui a l'ID 3185.",
+    "passage_id": "P016",
+    "chunk_id": 237,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 7,
+    "source_text": "03 • ARCHITECTURE\nTokens, identifiants et représentations\nLe tokenizer ne “comprend” pas : il segmente et convertit le texte en identifiants numériques.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n08\nTEXTE\nI love this movie!\nTOKENS / IDS\nI\n100\nlove\n756\nthis\n42\nmovie\n3185\n!\n328\nEMBEDDING\n•Vecteur numérique associé à un \ntoken.\n•Au départ, représentation non \ncontextualisée.\nLAST_HIDDEN_STATE\n•Représentations contextualisées \naprès les couches Transformer.\n•Dans le TP, ce sont ces vecteurs \nqui sont affichés.\nNote : les IDs ci-dessus sont illustratifs. Les vrais IDs dépendent du tokenizer chargé et des tokens spéciaux ajoutés.",
+    "generation_seconds": 3.32
+  },
+  {
+    "question": "Quel est le but de la validation dans le processus d’apprentissage automatique ?",
+    "options": {
+      "A": "Comparer les configurations et choisir les hyperparamètres",
+      "B": "Estimer les performances sur des données non utilisées pour le choix",
+      "C": "Utiliser indirectement l’information du test pour prendre des décisions de conception",
+      "D": "Ajuster les paramètres du modèle"
+    },
+    "correct_answer": "A",
+    "explanation": "La validation dans le processus d’apprentissage automatique vise à comparer les configurations et à choisir les hyperparamètres, ce qui est explicitement mentionné dans le texte.",
+    "passage_id": "P017",
+    "chunk_id": 238,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 8,
+    "source_text": "04 • DONNÉES\nSéparer les données pour apprendre et vérifier\nLa séparation des données fait partie du protocole expérimental, pas d’un détail d’implémentation.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n09\nTRAIN\n•Ajuster les paramètres du modèle.\n•Utilisé pendant l’optimisation.\nVALIDATION\n•Comparer les configurations.\n•Choisir les hyperparamètres / early \nstopping.\nTEST\n•Estimation finale sur des données non \nutilisées pour le choix.\n•À préserver jusqu’à la fin.\nFuite de données = utiliser indirectement l’information du test pour prendre des décisions de conception.",
+    "generation_seconds": 3.47
+  },
+  {
+    "question": "Dans le protocole expérimental, la séparation des données pour apprendre et vérifier fait partie de l'étape de l'étape de quoi ?",
+    "options": {
+      "A": "Ajuster les paramètres du modèle",
+      "B": "Utilisé pendant l’optimisation",
+      "C": "Comparaison des configurations et choix des hyperparamètres / early stopping",
+      "D": "Estimation finale sur des données non utilisées pour le choix"
+    },
+    "correct_answer": "C",
+    "explanation": "La séparation des données pour apprendre et vérifier fait partie de l'étape de validation. Elle permet de comparer les configurations et de choisir les hyperparamètres et l'utilisation de early stopping.",
+    "passage_id": "P017",
+    "chunk_id": 238,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 8,
+    "source_text": "04 • DONNÉES\nSéparer les données pour apprendre et vérifier\nLa séparation des données fait partie du protocole expérimental, pas d’un détail d’implémentation.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n09\nTRAIN\n•Ajuster les paramètres du modèle.\n•Utilisé pendant l’optimisation.\nVALIDATION\n•Comparer les configurations.\n•Choisir les hyperparamètres / early \nstopping.\nTEST\n•Estimation finale sur des données non \nutilisées pour le choix.\n•À préserver jusqu’à la fin.\nFuite de données = utiliser indirectement l’information du test pour prendre des décisions de conception.",
+    "generation_seconds": 3.7
+  },
+  {
+    "question": "Quels sont les éléments essentiels d'un protocole de comparaison sans fausser l'expérience ?",
+    "options": {
+      "A": "Même découpage train / validation / test",
+      "B": "Mêmes métriques et même protocole d’évaluation",
+      "C": "Nombre de paramètres entraînables",
+      "D": "Évolution de la loss"
+    },
+    "correct_answer": "B",
+    "explanation": "Le protocole de comparaison mentionne que les mêmes métriques et même protocole d'évaluation sont essentiels pour éviter de fausser l'expérience, ce qui correspond à l'option B.",
+    "passage_id": "P018",
+    "chunk_id": 247,
+    "method": "original",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 17,
+    "source_text": "10 • PROTOCOLE\nComment comparer sans fausser l’expérience ?\nUne comparaison est informative lorsque la stratégie est la variable principale, pas une combinaison de changements non contrôlés.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n21\nCONSTANT À CONTRÔLER\n•Même découpage train / validation / test.\n•Même définition des labels.\n•Mêmes métriques et même protocole d’évaluation.\n•Configuration et checkpoint initial documentés.\n•Graines aléatoires fixées si possible.\nVARIABLES À OBSERVER\n•Nombre de paramètres entraînables.\n•Durée d’entraînement / inférence.\n•Performance validation puis test.\n•Évolution de la loss.\n•Types d’erreurs et robustesse.\nComparer la qualité ET le coût : le meilleur score n’est pas toujours la meilleure solution d’ingénierie.",
+    "generation_seconds": 3.54
+  },
+  {
+    "question": "Quel protocole est-il recommandé pour une comparaison informative sans fausser l’expérience ?",
+    "options": {
+      "A": "Comparer les performances sur les ensembles de données de validation et de test uniquement",
+      "B": "Utiliser des configurations et checkpoints différents pour chaque ensemble de données",
+      "C": "Contrôler les mêmes variables pour chaque ensemble de données de train, de validation et de test",
+      "D": "Observer uniquement le nombre de paramètres entraînables et la durée d’entraînement"
+    },
+    "correct_answer": "C",
+    "explanation": "Le protocole recommandé pour une comparaison informative sans fausser l’expérience est de contrôler les mêmes variables pour chaque ensemble de données de train, de validation et de test. Cela permet de comparer de manière équitable et fiable les performances des modèles entraînés sur ces ensembles de données.",
+    "passage_id": "P018",
+    "chunk_id": 247,
+    "method": "improved",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 17,
+    "source_text": "10 • PROTOCOLE\nComment comparer sans fausser l’expérience ?\nUne comparaison est informative lorsque la stratégie est la variable principale, pas une combinaison de changements non contrôlés.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n21\nCONSTANT À CONTRÔLER\n•Même découpage train / validation / test.\n•Même définition des labels.\n•Mêmes métriques et même protocole d’évaluation.\n•Configuration et checkpoint initial documentés.\n•Graines aléatoires fixées si possible.\nVARIABLES À OBSERVER\n•Nombre de paramètres entraînables.\n•Durée d’entraînement / inférence.\n•Performance validation puis test.\n•Évolution de la loss.\n•Types d’erreurs et robustesse.\nComparer la qualité ET le coût : le meilleur score n’est pas toujours la meilleure solution d’ingénierie.",
+    "generation_seconds": 4.73
+  },
+  {
+    "question": "Prof. Houda Orchi mentionne que pour que les machines puissent penser, elles doivent être enseignées à faire quoi ?",
+    "options": {
+      "A": "Comprendre les langages naturels",
+      "B": "Apprendre à lire",
+      "C": "Apprendre à voir",
+      "D": "Apprendre à écrire"
+    },
+    "correct_answer": "C",
+    "explanation": "Prof. Houda Orchi mentionne que pour que les machines puissent penser, elles doivent être enseignées à voir, ce qui correspond à la réponse C.",
+    "passage_id": "P019",
+    "chunk_id": 139,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 1,
+    "source_text": "“If we want machines to think, we need to teach them to see.” — Fei-Fei Li\nVision par Ordinateur\nDES IMAGES AUX CONNAISSANCES\nProf. Houda Orchi\n· Enseignante-chercheuse · 2026–2027\nLA VISION AU SERVICE D’UN MONDE INTELLIGENT\n1 / 20",
+    "generation_seconds": 3.1
+  },
+  {
+    "question": "Selon Prof. Houda Orchi, quel est le but principal de la vision par ordinateur ?",
+    "options": {
+      "A": "Permettre aux machines de penser",
+      "B": "Permettre aux machines de voir",
+      "C": "Permettre aux machines d'apprendre",
+      "D": "Permettre aux machines de comprendre"
+    },
+    "correct_answer": "B",
+    "explanation": "Prof. Houda Orchi a déclaré : 'If we want machines to think, we need to teach them to see.' Ce qui indique qu'elle pense que le but principal de la vision par ordinateur est de permettre aux machines de voir.",
+    "passage_id": "P019",
+    "chunk_id": 139,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 1,
+    "source_text": "“If we want machines to think, we need to teach them to see.” — Fei-Fei Li\nVision par Ordinateur\nDES IMAGES AUX CONNAISSANCES\nProf. Houda Orchi\n· Enseignante-chercheuse · 2026–2027\nLA VISION AU SERVICE D’UN MONDE INTELLIGENT\n1 / 20",
+    "generation_seconds": 3.52
+  },
+  {
+    "question": "Quelle est la différence principale entre l'approche classique et l'approche profonde en vision par ordinateur ?",
+    "options": {
+      "A": "L'approche classique utilise des images annotées, tandis que l'approche profonde utilise des caractéristiques conçues manuellement.",
+      "B": "L'approche classique apprend automatiquement les caractéristiques, tandis que l'approche profonde utilise des images annotées.",
+      "C": "L'approche classique utilise des caractéristiques conçues manuellement, tandis que l'approche profonde apprend automatiquement les caractéristiques.",
+      "D": "L'approche classique et l'approche profonde utilisent des caractéristiques conçues manuellement."
+    },
+    "correct_answer": "C",
+    "explanation": "Selon le texte, l'approche classique utilise des caractéristiques conçues manuellement, tandis que l'approche profonde apprend automatiquement les caractéristiques.",
+    "passage_id": "P020",
+    "chunk_id": 157,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 19,
+    "source_text": "CHAPITRE \n1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n2012–2019 : Essor des réseaux profonds\nLes caractéristiques sont apprises à partir d’images annotées.\nVISION PAR ORDINATEUR · 2026–2027\n19 / 20\nAPPROCHE CLASSIQUE\nCaractéristiques conçues\nmanuellement.\nAPPROCHE PROFONDE\nCaractéristiques apprises \nautomatiquement.\nAPPLICATIONS\nClassification : AlexNet / ResNet • Détection : YOLO • Segmentation : \nU-Net\nPoint de vigilance : qualité des annotations, coût de calcul, biais et \nsurapprentissage.",
+    "generation_seconds": 5.3
+  },
+  {
+    "question": "Selon la théorie de l'apprentissage profond, quelles caractéristiques d'une vision par ordinateur sont apprises automatiquement ?",
+    "options": {
+      "A": "Caractéristiques conçues manuellement",
+      "B": "Caractéristiques apprises automatiquement",
+      "C": "Caractéristiques conçues à partir d'images annotées",
+      "D": "Caractéristiques conçues à partir de données non annotées"
+    },
+    "correct_answer": "B",
+    "explanation": "Selon la théorie de l'apprentissage profond, les caractéristiques d'une vision par ordinateur sont apprises automatiquement. Cette information est clairement mentionnée dans le passage.",
+    "passage_id": "P020",
+    "chunk_id": 157,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 19,
+    "source_text": "CHAPITRE \n1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n2012–2019 : Essor des réseaux profonds\nLes caractéristiques sont apprises à partir d’images annotées.\nVISION PAR ORDINATEUR · 2026–2027\n19 / 20\nAPPROCHE CLASSIQUE\nCaractéristiques conçues\nmanuellement.\nAPPROCHE PROFONDE\nCaractéristiques apprises \nautomatiquement.\nAPPLICATIONS\nClassification : AlexNet / ResNet • Détection : YOLO • Segmentation : \nU-Net\nPoint de vigilance : qualité des annotations, coût de calcul, biais et \nsurapprentissage.",
+    "generation_seconds": 3.99
+  },
+  {
+    "question": "Dans le contexte de la vision par ordinateur, quelle opération est utilisée pour décrire la couleur, la texture et la forme d'une scène?",
+    "options": {
+      "A": "Extraction",
+      "B": "Description",
+      "C": "Reconstruction 3D",
+      "D": "Reconnaissance"
+    },
+    "correct_answer": "B",
+    "explanation": "La question B est correcte car le texte indique 'Décrire couleur, texture et forme' comme sortie de l'opération de description du contenu.",
+    "passage_id": "P021",
+    "chunk_id": 146,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 8,
+    "source_text": "CHAPITRE \n1\nINTRODUCTION\nProf. Houda Orchi\nLes opérations de Traitement d’ima— 2/2\nExtraction, description et reconnaissance du contenu\nVISION PAR ORDINATEUR · 2026–2027\n8 / 20\nReconstruction 3D\nEstimer la géométrie spatiale \nd’une scène.\nSortie : Modèle 3D\nReprésentation\nDécrire couleur, texture et \nforme.\nSortie : Caractéristiques\nAnalyse\nCalculer des mesures à partir \ndes pixels.\nSortie : Statistiques et mesures\nReconnaissance\nIdentifier et interpréter le \ncontenu.\nSortie : Classe ou décision",
+    "generation_seconds": 2.85
+  },
+  {
+    "question": "Quelle opération de Traitement d’image est-elle impliquée dans la reconstruction 3D d’une scène ?",
+    "options": {
+      "A": "Calculer des mesures à partir des pixels.",
+      "B": "Identifier et interpréter le contenu.",
+      "C": "Estimer la géométrie spatiale d’une scène.",
+      "D": "Décrire couleur, texture et forme."
+    },
+    "correct_answer": "C",
+    "explanation": "La reconstruction 3D d’une scène implique d'estimer la géométrie spatiale de la scène, ce qui correspond à l'option C. Les autres options sont impliqués dans d'autres opérations de traitement d'image, mais ne sont pas spécifiques à la reconstruction 3D.",
+    "passage_id": "P021",
+    "chunk_id": 146,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 8,
+    "source_text": "CHAPITRE \n1\nINTRODUCTION\nProf. Houda Orchi\nLes opérations de Traitement d’ima— 2/2\nExtraction, description et reconnaissance du contenu\nVISION PAR ORDINATEUR · 2026–2027\n8 / 20\nReconstruction 3D\nEstimer la géométrie spatiale \nd’une scène.\nSortie : Modèle 3D\nReprésentation\nDécrire couleur, texture et \nforme.\nSortie : Caractéristiques\nAnalyse\nCalculer des mesures à partir \ndes pixels.\nSortie : Statistiques et mesures\nReconnaissance\nIdentifier et interpréter le \ncontenu.\nSortie : Classe ou décision",
+    "generation_seconds": 3.91
+  },
+  {
+    "question": "Quel est le nom du réseau neuronal introduit en 2012 qui a marqué un tournant dans l'apprentissage profond appliqué à l'analyse d'images ?",
+    "options": {
+      "A": "SIFT",
+      "B": "HOG",
+      "C": "AlexNet",
+      "D": "SURF"
+    },
+    "correct_answer": "C",
+    "explanation": "Le réseau neuronal AlexNet a été introduit en 2012 et a marqué un tournant dans l'apprentissage profond appliqué à l'analyse d'images. Il a permis des progrès significatifs dans le domaine de la vision par ordinateur.",
+    "passage_id": "P022",
+    "chunk_id": 153,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 15,
+    "source_text": "CHAPITRE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n16 / 20\nANNÉE UNIVERSITAIRE 2026–2027\nCHAPITR\nE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n15 / 20\nDes caractéristiques conçues aux représentations apprises\n2004–2006\nDescripteurs\nSIFT (2004), \nHOG (2005) et \nSURF (2006).\n2012\nAlexNet\nTournant\ndu\ndeep\nlearning sur\nImageNet.\n2015–2016\nU-Net / YOLO\nSegmentation\nbiomédicale\net\ndétection\nrapide.\n2020–2023\nViT / CLIP / \nSAM\nTransformers, \nimage–texte et \nsegmentation\nguidée.\nFrise historique : 2000–2023",
+    "generation_seconds": 3.75
+  },
+  {
+    "question": "Quel événement a marqué le tournant du deep learning sur ImageNet ?",
+    "options": {
+      "A": "La création de SIFT en 2004",
+      "B": "L'année 2012",
+      "C": "La mise au point de AlexNet en 2012",
+      "D": "La mise au point de U-Net en 2015"
+    },
+    "correct_answer": "C",
+    "explanation": "La mise au point de AlexNet en 2012 a été un tournant majeur pour le deep learning appliqué à l'image, en particulier sur le concours ImageNet. Cette découverte a permis des progrès significatifs dans le traitement et la compréhension des images par ordinateur.",
+    "passage_id": "P022",
+    "chunk_id": 153,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 15,
+    "source_text": "CHAPITRE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n16 / 20\nANNÉE UNIVERSITAIRE 2026–2027\nCHAPITR\nE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n15 / 20\nDes caractéristiques conçues aux représentations apprises\n2004–2006\nDescripteurs\nSIFT (2004), \nHOG (2005) et \nSURF (2006).\n2012\nAlexNet\nTournant\ndu\ndeep\nlearning sur\nImageNet.\n2015–2016\nU-Net / YOLO\nSegmentation\nbiomédicale\net\ndétection\nrapide.\n2020–2023\nViT / CLIP / \nSAM\nTransformers, \nimage–texte et \nsegmentation\nguidée.\nFrise historique : 2000–2023",
+    "generation_seconds": 4.22
+  },
+  {
+    "question": "Quelle est la branche de l'intelligence artificielle qui permet à une machine de traiter, d'analyser et d'interpréter des images acquises pour reproduire certaines fonctions de la vision humaine ?",
+    "options": {
+      "A": "Traitement d’images",
+      "B": "Vision artificielle",
+      "C": "Réseau de neurones",
+      "D": "Machine learning"
+    },
+    "correct_answer": "B",
+    "explanation": "La question se réfère à la branche de l'intelligence artificielle qui permet à une machine de traiter, d'analyser et d'interpréter des images acquises pour reproduire certaines fonctions de la vision humaine. Selon le texte, cette branche est appelée 'vision artificielle'.",
+    "passage_id": "P023",
+    "chunk_id": 143,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 5,
+    "source_text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nTraitement d’images et vision artificielle\nDeux notions complémentaires : transformer une image et en comprendre le contenu\nANNÉE UNIVERSITAIRE 2026–2027\nTRAITEMENT D’IMAGES\nDiscipline de l’informatique et \ndes mathématiques appliquées\nqui étudie les images \nnumériques et leurs\ntransformations afin\nd’améliorer leur qualité ou d’en\nextraire des informations.\nEx. : filtrage, restauration, \ncontraste\nVISION ARTIFICIELLE\nBranche de l’intelligence\nartificielle qui permet à une\nmachine de traiter, d’analyser\net d’interpréter des images \nacquises pour reproduire\ncertaines fonctions de la vision \nhumaine.\nEx. : détecter et reconnaître\ndes objets\nLe traitement d’images prépare les données utilisées par la vision \nartificielle.\n5 / 20",
+    "generation_seconds": 4.23
+  },
+  {
+    "question": "Quelle est la discipline qui étudie les images numériques et leurs transformations afin d’améliorer leur qualité ou d’en extraire des informations ?",
+    "options": {
+      "A": "Traitement d’images",
+      "B": "Vision artificielle",
+      "C": "Ingénierie des matériaux",
+      "D": "Ingénierie des systèmes"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage indique que le traitement d’images étudie les images numériques et leurs transformations afin d’améliorer leur qualité ou d’en extraire des informations. Par conséquent, la question 'Quelle est la discipline qui étudie les images numériques et leurs transformations afin d’améliorer leur qualité ou d’en extraire des informations ?' a pour réponse correcte 'Traitement d’images'.",
+    "passage_id": "P023",
+    "chunk_id": 143,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 5,
+    "source_text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nTraitement d’images et vision artificielle\nDeux notions complémentaires : transformer une image et en comprendre le contenu\nANNÉE UNIVERSITAIRE 2026–2027\nTRAITEMENT D’IMAGES\nDiscipline de l’informatique et \ndes mathématiques appliquées\nqui étudie les images \nnumériques et leurs\ntransformations afin\nd’améliorer leur qualité ou d’en\nextraire des informations.\nEx. : filtrage, restauration, \ncontraste\nVISION ARTIFICIELLE\nBranche de l’intelligence\nartificielle qui permet à une\nmachine de traiter, d’analyser\net d’interpréter des images \nacquises pour reproduire\ncertaines fonctions de la vision \nhumaine.\nEx. : détecter et reconnaître\ndes objets\nLe traitement d’images prépare les données utilisées par la vision \nartificielle.\n5 / 20",
+    "generation_seconds": 4.33
+  },
+  {
+    "question": "Dans le processus de traitement d'image d'un véhicule autonome, quel est le rôle de l’analyse ?",
+    "options": {
+      "A": "Classer ou localiser les objets détectés",
+      "B": "Débruiter et améliorer le contraste des images",
+      "C": "Acquérir les images à partir d'une caméra ou d'un scanner",
+      "D": "Alerter ou prendre des actions basées sur les décisions prises"
+    },
+    "correct_answer": "A",
+    "explanation": "L'analyse dans le processus de traitement d'image d'un véhicule autonome consiste à extraire les objets et leurs caractéristiques. La classement ou la localisation des objets détectés est effectué dans la phase de détection, qui suit l'analyse.",
+    "passage_id": "P024",
+    "chunk_id": 147,
+    "method": "original",
+    "source": "chapter 1 finalv.pdf",
+    "page": 9,
+    "source_text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nDe l’image à la décision\nUne chaîne de traitement illustrée par un véhicule autonome\n10 / 20\n01\nACQUISITION\nCaméra ou \nscanner\n›\n02\nPRÉTRAITEMEN\nT\nDébruiter et \naméliorer le \ncontraste\n›\n03\nANALYSE\nExtraire objets\net \ncaractéristique\ns\n›\n04\nINTERPRÉTATI\nON\nClasser ou\nlocaliser\n›\n05\nDÉCISION\nAlerte ou \naction\nLa caméra observe la route → un piéton est détecté → le système décide de \nfreiner.\nANNÉE UNIVERSITAIRE 2026–2027\nEXEMPLE · VÉHICULE AUTONOME\n.\nCHAPITR\nE 1\nINTRODUCTION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n10 / 20",
+    "generation_seconds": 4.24
+  },
+  {
+    "question": "Dans le processus de traitement d'image d'un véhicule autonome, quelle étape suit l'acquisition des données ?",
+    "options": {
+      "A": "Analyse des objets et caractéristiques",
+      "B": "Prétraitement du débruitage et amélioration du contraste",
+      "C": "Décision de freinage ou d'alerte",
+      "D": "Interprétation et classification"
+    },
+    "correct_answer": "B",
+    "explanation": "Le passage indique que la chaîne de traitement d'image d'un véhicule autonome commence par l'acquisition des données, qui est effectuée par une caméra ou un scanner. Cette étape est située avant le prétraitement du débruitage et amélioration du contraste, qui est l'étape suivante dans le processus.",
+    "passage_id": "P024",
+    "chunk_id": 147,
+    "method": "improved",
+    "source": "chapter 1 finalv.pdf",
+    "page": 9,
+    "source_text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nDe l’image à la décision\nUne chaîne de traitement illustrée par un véhicule autonome\n10 / 20\n01\nACQUISITION\nCaméra ou \nscanner\n›\n02\nPRÉTRAITEMEN\nT\nDébruiter et \naméliorer le \ncontraste\n›\n03\nANALYSE\nExtraire objets\net \ncaractéristique\ns\n›\n04\nINTERPRÉTATI\nON\nClasser ou\nlocaliser\n›\n05\nDÉCISION\nAlerte ou \naction\nLa caméra observe la route → un piéton est détecté → le système décide de \nfreiner.\nANNÉE UNIVERSITAIRE 2026–2027\nEXEMPLE · VÉHICULE AUTONOME\n.\nCHAPITR\nE 1\nINTRODUCTION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n10 / 20",
+    "generation_seconds": 4.37
+  },
+  {
+    "question": "Quelle relation représente une transformation linéaire ou affine sur une image ?",
+    "options": {
+      "A": "g = f + b",
+      "B": "g = af + b",
+      "C": "g = f / a + b",
+      "D": "g = f - a + b"
+    },
+    "correct_answer": "B",
+    "explanation": "La relation g = af + b est décrite dans le texte comme représentant une transformation linéaire ou affine sur une image.",
+    "passage_id": "P025",
+    "chunk_id": 200,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 42,
+    "source_text": "Opérateurs linéaires et non linéaires\nComparer les effets sur les intensités avant et après transformation.\nLinéaire ou affine\nNon linéaire\nf\ng\nRelation représentée par une droite\ng = af + b | Négatif : 255 − f\nModifie la luminosité ou le contraste.\nf\ng\nCourbes gamma (γ)\nγ < 1 : éclaircit | γ > 1 : assombrit\nL’effet dépend du niveau d’intensité.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n43 / 73",
+    "generation_seconds": 2.67
+  },
+  {
+    "question": "Quelle relation entre f et g représente une transformation linéaire ou affine sur une image ?",
+    "options": {
+      "A": "g = f + b",
+      "B": "g = af + b",
+      "C": "g = f / a + b",
+      "D": "g = 255 - f"
+    },
+    "correct_answer": "B",
+    "explanation": "La relation g = af + b est utilisée pour représenter une transformation affine. Dans le contexte de l'image, si f est l'intensité d'une pixel et g est l'intensité après transformation, cette relation est linéaire ou affine. Les valeurs de a et b sont généralement spécifiées dans le cours, mais ici nous utilisons a = 1 pour simplifier. La valeur de b peut être négative, comme dans la relation g = 255 - f, ce qui correspond à une transformation qui diminue l'intensité (assombrit).",
+    "passage_id": "P025",
+    "chunk_id": 200,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 42,
+    "source_text": "Opérateurs linéaires et non linéaires\nComparer les effets sur les intensités avant et après transformation.\nLinéaire ou affine\nNon linéaire\nf\ng\nRelation représentée par une droite\ng = af + b | Négatif : 255 − f\nModifie la luminosité ou le contraste.\nf\ng\nCourbes gamma (γ)\nγ < 1 : éclaircit | γ > 1 : assombrit\nL’effet dépend du niveau d’intensité.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n43 / 73",
+    "generation_seconds": 4.9
+  },
+  {
+    "question": "Quelle est la résolution en pixels par pouce (ppp) pour une définition de 4 pixels par pouce ?",
+    "options": {
+      "A": "4 ppp",
+      "B": "8 ppp",
+      "C": "16 ppp",
+      "D": "32 ppp"
+    },
+    "correct_answer": "A",
+    "explanation": "La question se réfère à la définition de 4 pixels par pouce, qui est directement mentionnée dans le texte. La réponse correcte est A (4 ppp).",
+    "passage_id": "P026",
+    "chunk_id": 179,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 21,
+    "source_text": "Résolution : pixels par unité de longueur\nLa résolution relie la définition en pixels à la dimension physique sur un écran ou une impression.\nRésolution en ppp (ou ppi) = nombre de pixels ÷ longueur en pouces\n4 pixels par pouce\n8 pixels par pouce\nMême surface : 1 pouce × 1 pouce\nMême surface : 1 pouce × 1 pouce\n1 pouce = 2,54 cm\nDimension (cm) = (pixels ÷ ppp )× 2,54\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n22 / 73",
+    "generation_seconds": 3.03
+  },
+  {
+    "question": "Quelle est la formule correcte pour convertir des pixels en centimètres en fonction de la résolution en pixels par pouce (ppp) ?",
+    "options": {
+      "A": "Dimension (cm) = (pixels ÷ ppp )× 2,54",
+      "B": "Dimension (cm) = (pixels × ppp )× 2,54",
+      "C": "Dimension (cm) = (pixels ÷ ppp )÷ 2,54",
+      "D": "Dimension (cm) = (pixels × ppp )÷ 2,54"
+    },
+    "correct_answer": "A",
+    "explanation": "La formule correcte pour convertir des pixels en centimètres en fonction de la résolution en pixels par pouce (ppp) est Dimension (cm) = (pixels ÷ ppp )× 2,54.",
+    "passage_id": "P026",
+    "chunk_id": 179,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 21,
+    "source_text": "Résolution : pixels par unité de longueur\nLa résolution relie la définition en pixels à la dimension physique sur un écran ou une impression.\nRésolution en ppp (ou ppi) = nombre de pixels ÷ longueur en pouces\n4 pixels par pouce\n8 pixels par pouce\nMême surface : 1 pouce × 1 pouce\nMême surface : 1 pouce × 1 pouce\n1 pouce = 2,54 cm\nDimension (cm) = (pixels ÷ ppp )× 2,54\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n22 / 73",
+    "generation_seconds": 4.57
+  },
+  {
+    "question": "Quelle formule est utilisée pour déterminer les nouvelles coordonnées (x', y') après une rotation d'angle θ autour de l'origine dans un repère cartésien ?",
+    "options": {
+      "A": "x' = x cos θ + y sin θ",
+      "B": "x' = x sin θ − y cos θ",
+      "C": "x' = x sin θ + y cos θ",
+      "D": "x' = x cos θ − y sin θ"
+    },
+    "correct_answer": "D",
+    "explanation": "La formule correcte pour déterminer les nouvelles coordonnées (x', y') après une rotation d'angle θ autour de l'origine dans un repère cartésien est x' = x cos θ − y sin θ. Cette formule est directement fournie dans le texte du cours.",
+    "passage_id": "P027",
+    "chunk_id": 217,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 59,
+    "source_text": "Rotation autour de l’origine\nRotation d’angle θ\nChaque point tourne autour de l’origine du \nrepère.\nUn angle positif est antihoraire dans un \nrepère cartésien classique.\nx′ = x cos θ − y sin θ\ny′ = x sin θ + y cos θ\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n60 / 73",
+    "generation_seconds": 4.69
+  },
+  {
+    "question": "Quelle formule détermine la transformation des coordonnées (x, y) en coordonnées (x', y') après une rotation d’angle θ autour de l’origine ?",
+    "options": {
+      "A": "x' = x cos θ + y sin θ",
+      "B": "x' = x sin θ − y cos θ",
+      "C": "x' = x cos θ − y sin θ",
+      "D": "x' = x sin θ + y cos θ"
+    },
+    "correct_answer": "C",
+    "explanation": "La formule correcte pour déterminer les nouvelles coordonnées (x', y') après une rotation d’angle θ autour de l’origine est x' = x cos θ − y sin θ. Cette formule est directement tirée de la formule donnée dans le passage : x' = x cos θ − y sin θ.",
+    "passage_id": "P027",
+    "chunk_id": 217,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 59,
+    "source_text": "Rotation autour de l’origine\nRotation d’angle θ\nChaque point tourne autour de l’origine du \nrepère.\nUn angle positif est antihoraire dans un \nrepère cartésien classique.\nx′ = x cos θ − y sin θ\ny′ = x sin θ + y cos θ\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n60 / 73",
+    "generation_seconds": 4.85
+  },
+  {
+    "question": "Dans le contexte du chapitre 2 sur l'acquisition et le prétraitement, quel aspect de la géométrie d’une scène est déterminé par la projection sur le capteur d'une caméra sténopé ?",
+    "options": {
+      "A": "La résolution du capteur",
+      "B": "La qualité de l'image",
+      "C": "La projection 3D → 2D",
+      "D": "La luminosité de l'image"
+    },
+    "correct_answer": "C",
+    "explanation": "Le texte mentionne spécifiquement 'projection 3D → 2D' dans le contexte du chapitre sur l'acquisition et le prétraitement, indiquant que c'est l'aspect de la géométrie d'une scène déterminé par la projection sur le capteur d'une caméra sténopé.",
+    "passage_id": "P028",
+    "chunk_id": 160,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 2,
+    "source_text": "Caméra sténopé : projection 3D → 2D\nComprendre comment la géométrie d’une scène détermine sa projection sur le capteur\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n02 / 73",
+    "generation_seconds": 4.52
+  },
+  {
+    "question": "Quelle option correcte décrit la façon dont la géométrie d’une scène détermine sa projection sur le capteur lors d'une projection 3D vers 2D ?",
+    "options": {
+      "A": "La géométrie d’une scène détermine sa projection sur le capteur en modifiant la profondeur des objets.",
+      "B": "La géométrie d’une scène détermine sa projection sur le capteur en modifiant la taille des objets.",
+      "C": "La géométrie d’une scène détermine sa projection sur le capteur en modifiant la position des objets.",
+      "D": "La géométrie d’une scène détermine sa projection sur le capteur en modifiant la couleur des objets."
+    },
+    "correct_answer": "A",
+    "explanation": "La projection 3D vers 2D modifie la profondeur des objets, ce qui change leur apparence sur le capteur. Les objets qui étaient plus loin dans la scène apparaissent plus petits et ceux qui étaient plus proches apparaissent plus grands. Cette modification de la profondeur est ce qui détermine la projection sur le capteur.",
+    "passage_id": "P028",
+    "chunk_id": 160,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 2,
+    "source_text": "Caméra sténopé : projection 3D → 2D\nComprendre comment la géométrie d’une scène détermine sa projection sur le capteur\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n02 / 73",
+    "generation_seconds": 6.13
+  },
+  {
+    "question": "Quelle méthode de seuillage est utile si l'histogramme de l'image a des groupes séparables ?",
+    "options": {
+      "A": "Seuil fixe",
+      "B": "Seuil Otsu",
+      "C": "Seuil adaptatif",
+      "D": "Seuil global"
+    },
+    "correct_answer": "B",
+    "explanation": "La question mentionne que l'histogramme de l'image a des groupes séparables, ce qui est utile pour le seuillage Otsu. Le seuillage Otsu minimise la dispersion intra-classes, ce qui est pertinent pour des histogrammes avec des groupes séparables.",
+    "passage_id": "P029",
+    "chunk_id": 214,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 56,
+    "source_text": "Seuil fixe\nT choisi avant l’analyse\nMême valeur T sur \ntoute l’image\nUtile si : Éclairage\nstable\nOtsu\nSeuil global calculé\nMinimise la dispersion \nintra-classes\nUtile si : Histogramme\navec groupes séparables\nAdaptatif\nT calculé localement\nMoyenne/gaussienne\ndu voisinage − C\nUtile si : Illumination \nnon uniforme\nOtsu ne corrige pas à lui seul un éclairage spatialement variable.\nChoisir un seuil : fixe, Otsu ou adaptatif\nTrois méthodes pour convertir une image en masque binaire\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n57 / 73",
+    "generation_seconds": 3.56
+  },
+  {
+    "question": "Quelle méthode de seuillage est-elle utile si l'éclairage de l'image est stable ?",
+    "options": {
+      "A": "Seuil fixe",
+      "B": "Seuil global calculé par Otsu",
+      "C": "Seuil adaptatif",
+      "D": "Seuil fixe, Otsu ou adaptatif"
+    },
+    "correct_answer": "A",
+    "explanation": "La méthode de seuillage utile si l'éclairage de l'image est stable est le seuil fixe. Selon le passage, 'Seuil fixe, Otsu ou adaptatif' est utile si l'éclairage est spatialement variable, tandis que 'Seuil global calculé par Otsu' est utile si l'éclairage est stable.",
+    "passage_id": "P029",
+    "chunk_id": 214,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 56,
+    "source_text": "Seuil fixe\nT choisi avant l’analyse\nMême valeur T sur \ntoute l’image\nUtile si : Éclairage\nstable\nOtsu\nSeuil global calculé\nMinimise la dispersion \nintra-classes\nUtile si : Histogramme\navec groupes séparables\nAdaptatif\nT calculé localement\nMoyenne/gaussienne\ndu voisinage − C\nUtile si : Illumination \nnon uniforme\nOtsu ne corrige pas à lui seul un éclairage spatialement variable.\nChoisir un seuil : fixe, Otsu ou adaptatif\nTrois méthodes pour convertir une image en masque binaire\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n57 / 73",
+    "generation_seconds": 4.15
+  },
+  {
+    "question": "Quelle est la taille de l'échantillon utilisé pour l'acquisition d'image dans le cours ?",
+    "options": {
+      "A": "96 × 96 échantillons",
+      "B": "24 × 24 échantillons",
+      "C": "120 × 120 échantillons",
+      "D": "160 × 160 échantillons"
+    },
+    "correct_answer": "A",
+    "explanation": "Le texte indique clairement que la taille d'échantillonnage utilisée pour l'acquisition d'image est de 96 × 96 échantillons.",
+    "passage_id": "P030",
+    "chunk_id": 171,
+    "method": "original",
+    "source": "chapter 2 complet.pdf",
+    "page": 13,
+    "source_text": "Échantillonnage spatial : effet sur une photo\nÉchantillonnage : trois densités\nDétails de référence\n96 × 96 échantillons\n24 × 24 échantillons\nRéduire la définition supprime des détails ; avant réduction, filtrer pour limiter \nl’aliasing.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n14 / 73",
+    "generation_seconds": 3.56
+  },
+  {
+    "question": "Quelle est la taille d'un échantillon dans un échantillonnage spatial de 96 × 96 échantillons ?",
+    "options": {
+      "A": "96 × 96 échantillons",
+      "B": "24 × 24 échantillons",
+      "C": "120 × 120 échantillons",
+      "D": "144 × 144 échantillons"
+    },
+    "correct_answer": "A",
+    "explanation": "La taille d'un échantillon dans un échantillonnage spatial de 96 × 96 échantillons est de 96 × 96 échantillons.",
+    "passage_id": "P030",
+    "chunk_id": 171,
+    "method": "improved",
+    "source": "chapter 2 complet.pdf",
+    "page": 13,
+    "source_text": "Échantillonnage spatial : effet sur une photo\nÉchantillonnage : trois densités\nDétails de référence\n96 × 96 échantillons\n24 × 24 échantillons\nRéduire la définition supprime des détails ; avant réduction, filtrer pour limiter \nl’aliasing.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n14 / 73",
+    "generation_seconds": 3.8
+  }
+]

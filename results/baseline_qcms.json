@@ -1,0 +1,223 @@
+[
+  {
+    "question": "Quel concept correspond à la définition suivante : « norme du noyau • gestion des bords • retournement du noyau en convolution » ?",
+    "options": {
+      "A": "Le tokenizer ne “comprend” pas",
+      "B": "Le top-p (ou noyau)",
+      "C": "À retenir",
+      "D": "Attention"
+    },
+    "correct_answer": "C",
+    "explanation": "Le passage associe « À retenir » à cette définition.",
+    "passage_id": "P001",
+    "chunk_id": 20,
+    "method": "rule_based",
+    "source": "Chapitre3 complet.pdf",
+    "page": 20,
+    "source_text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n20 / 46\nProduit de convolution\nDéfinition, noyau et calcul d’une nouvelle valeur de pixel\nSoit I une image numérique et h une fonction à valeurs réelles définie\nsur un voisinage [x₁, x₂] × [y₁, y₂].\nNoyau h[x,y]\n1\n1\n1\n1\n2\n1\n1\n1\n1\nExemple de voisinage\nLa fonction h est appelée noyau de convolution.\nChaque pixel de sortie résulte d’une somme de produits \nentre les coefficients du noyau et les pixels du voisinage.\nÀ retenir : norme du noyau • gestion des bords • retournement du noyau en convolution."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « la perplexité (le modèle est-il surpris ?), BLEU et ROUGE » ?",
+    "options": {
+      "A": "Une comparaison",
+      "B": "Plus T",
+      "C": "Classification",
+      "D": "Voir quatre outils"
+    },
+    "correct_answer": "D",
+    "explanation": "Le passage associe « Voir quatre outils » à cette définition.",
+    "passage_id": "P005",
+    "chunk_id": 75,
+    "method": "rule_based",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 26,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · B — ÉVALUER UN TEXTE GÉNÉRÉ\nPartie B — Objectif de la section\n26\nLien › Commençons par la perplexité, qui n'a pas besoin de référence.\nComprendre qu'un texte généré n'a pas une seule « bonne réponse » : comment \nmesurer sa qualité ?\nVoir quatre outils : la perplexité (le modèle est-il surpris ?), BLEU et ROUGE \n(recouvrement de mots avec une référence), l'évaluation humaine et le « LLM-juge ».\nRetenir qu'aucune mesure ne suffit seule : elles se complètent, et chacune a ses angles \nmorts."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « le meilleur texte n'est pas celui du glouton » ?",
+    "options": {
+      "A": "Faisceau, tour 2",
+      "B": "Attention",
+      "C": "p = 0,9",
+      "D": "Si le modèle"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage associe « Faisceau, tour 2 » à cette définition.",
+    "passage_id": "P006",
+    "chunk_id": 64,
+    "method": "rule_based",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 18,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nFaisceau, tour 2 : le meilleur texte n'est pas celui du glouton\n18\nLien › Mettons maintenant toutes les stratégies côte à côte pour les comparer.\nChaque texte gardé reçoit ses 2 meilleures suites : cela fait 4 candidats. On garde les 2 meilleurs scores\n(en doré).\nCandidat\nCalcul du score\nScore\n« satisfaits . »\n−0,91 + (−1,20)\n−2,11\n« satisfaits de »\n−0,91 + (−1,39)\n−2,30\n« contents de »\n−1,41 + (−0,22)\n−1,63\n« contents . »\n−1,41 + (−2,30)\n−3,71\nProbabilités du tour 2 inventées pour l'exemple.\nLe glouton aurait écrit « satisfaits . » : score \n−2,11.\nLe faisceau trouve « contents de » : score \n−1,63, plus proche de 0.\nUn début moins probable a mené à une \nmeilleure suite.\nÀ retenir. Le faisceau cherche un texte plus probable dans son ensemble, sans garantie de trouver le \nmeilleur."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « le modèle qui se répète. La pénalité s'en occupe » ?",
+    "options": {
+      "A": "Voir quatre outils",
+      "B": "Retenir qu'aucune mesure ne suffit seule",
+      "C": "Le top-p (ou noyau)",
+      "D": "Lien › Un autre problème"
+    },
+    "correct_answer": "D",
+    "explanation": "Le passage associe « Lien › Un autre problème » à cette définition.",
+    "passage_id": "P007",
+    "chunk_id": 60,
+    "method": "rule_based",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 14,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLe top-p (ou noyau) : s'adapter à la confiance du modèle\n14\nLien › Un autre problème : le modèle qui se répète. La pénalité s'en occupe.\nOn garde le plus petit groupe de mots dont le cumul \natteint p, puis on renormalise (Holtzman et al., 2020).\nMot\nProbabilité\nCumul\nsatisfaits\n0,404\n0,404\ncontents\n0,245\n0,649\nnombreux\n0,148\n0,797\npartis\n0,122\n0,919\nabsents\n0,081\n1,000\np = 0,9 : le cumul atteint 0,9 au 4e mot (0,919). On garde 4 \nmots et on divise par 0,919 : 0,44 ; 0,27 ; 0,16 ; 0,13.\nPourquoi c'est mieux que k fixe\nSi le modèle est sûr de lui, 1 ou 2 mots suffisent \npour atteindre p : on en garde peu. S’il hésite, il en \nfaut beaucoup plus. Le top-p s’adapte donc, alors \nque le top-k garde toujours k mots."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « petit, plus le premier mot domine » ?",
+    "options": {
+      "A": "Le top-p (ou noyau)",
+      "B": "La température",
+      "C": "Plus T",
+      "D": "Faisceau, tour 2"
+    },
+    "correct_answer": "C",
+    "explanation": "Le passage associe « Plus T » à cette définition.",
+    "passage_id": "P010",
+    "chunk_id": 58,
+    "method": "rule_based",
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 12,
+    "source_text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLa température : son effet sur les probabilités\n12\nLien › La température ne supprime aucun mot ; les filtres, eux, en éliminent.\nPour chaque mot, il y a trois barres : T = \n0,5 (foncée), T = 1 (dorée) et T = 2 \n(rouge). Plus une barre est haute, plus le \nmot est probable.\nQuand T monte, les mots rares gagnent, le \nmot de tête perd : la répartition s'aplatit.\nPlus T est petit, plus le premier mot domine."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « plus de paramètres entraînés peut améliorer l’adaptation, mais augmente le coût et le risque de » ?",
+    "options": {
+      "A": "p = 0,9",
+      "B": "Deux notions complémentaires",
+      "C": "Hypothèse à tester",
+      "D": "Objectif"
+    },
+    "correct_answer": "C",
+    "explanation": "Le passage associe « Hypothèse à tester » à cette définition.",
+    "passage_id": "P013",
+    "chunk_id": 232,
+    "method": "rule_based",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 2,
+    "source_text": "01 • CADRAGE\nLe vrai problème du TP\nNous ne comparons pas seulement des scores : nous comparons des stratégies d’apprentissage.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n03\nTÂCHE\n•Identifier le sentiment d’une critique.\n•Entrée : texte.\n•Sortie : positif ou négatif.\nMODÈLE\n•Un modèle a déjà appris des régularités \nlinguistiques.\n•Comment le rendre utile pour cette tâche ?\nDÉCISION\n•Aucun entraînement ?\n•Tête seule ?\n•Poids complets ou partiels ?\nHypothèse à tester : plus de paramètres entraînés peut améliorer l’adaptation, mais augmente le coût et le risque de \nsurapprentissage."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « prédire la bonne classe sur des critiques jamais utilisées pour ajuster le modèle » ?",
+    "options": {
+      "A": "Objectif",
+      "B": "Plus T",
+      "C": "Une comparaison",
+      "D": "Comparer la qualité ET le coût"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage associe « Objectif » à cette définition.",
+    "passage_id": "P015",
+    "chunk_id": 233,
+    "method": "rule_based",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 3,
+    "source_text": "02 • LA TÂCHE\nUne classification de sentiment\nLe jeu de données Rotten Tomatoes associe une critique de film à une étiquette de sentiment.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n04\nINPUT\n“The story was brilliant \nand moving.”\nCLASSIFIER\np(label | text)\nPOSITIVE\nlabel = 1\nNEGATIVE\nlabel = 0\nObjectif : prédire la bonne classe sur des critiques jamais utilisées pour ajuster le modèle.\nAttention : classification de texte ≠ génération de texte. Le modèle du TP produit des étiquettes, pas une critique rédigée."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « il segmente et convertit le texte en identifiants numériques » ?",
+    "options": {
+      "A": "Comparer la qualité ET le coût",
+      "B": "Le tokenizer ne “comprend” pas",
+      "C": "Classification",
+      "D": "γ < 1"
+    },
+    "correct_answer": "B",
+    "explanation": "Le passage associe « Le tokenizer ne “comprend” pas » à cette définition.",
+    "passage_id": "P016",
+    "chunk_id": 237,
+    "method": "rule_based",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 7,
+    "source_text": "03 • ARCHITECTURE\nTokens, identifiants et représentations\nLe tokenizer ne “comprend” pas : il segmente et convertit le texte en identifiants numériques.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n08\nTEXTE\nI love this movie!\nTOKENS / IDS\nI\n100\nlove\n756\nthis\n42\nmovie\n3185\n!\n328\nEMBEDDING\n•Vecteur numérique associé à un \ntoken.\n•Au départ, représentation non \ncontextualisée.\nLAST_HIDDEN_STATE\n•Représentations contextualisées \naprès les couches Transformer.\n•Dans le TP, ce sont ces vecteurs \nqui sont affichés.\nNote : les IDs ci-dessus sont illustratifs. Les vrais IDs dépendent du tokenizer chargé et des tokens spéciaux ajoutés."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « informative lorsque la stratégie est la variable principale, pas une combinaison de changements non contrôlés » ?",
+    "options": {
+      "A": "Une comparaison",
+      "B": "Deux notions complémentaires",
+      "C": "Objectif",
+      "D": "Le top-p (ou noyau)"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage associe « Une comparaison » à cette définition.",
+    "passage_id": "P018",
+    "chunk_id": 247,
+    "method": "rule_based",
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 17,
+    "source_text": "10 • PROTOCOLE\nComment comparer sans fausser l’expérience ?\nUne comparaison est informative lorsque la stratégie est la variable principale, pas une combinaison de changements non contrôlés.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n21\nCONSTANT À CONTRÔLER\n•Même découpage train / validation / test.\n•Même définition des labels.\n•Mêmes métriques et même protocole d’évaluation.\n•Configuration et checkpoint initial documentés.\n•Graines aléatoires fixées si possible.\nVARIABLES À OBSERVER\n•Nombre de paramètres entraînables.\n•Durée d’entraînement / inférence.\n•Performance validation puis test.\n•Évolution de la loss.\n•Types d’erreurs et robustesse.\nComparer la qualité ET le coût : le meilleur score n’est pas toujours la meilleure solution d’ingénierie."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « AlexNet / ResNet • Détection : YOLO • Segmentation » ?",
+    "options": {
+      "A": "Objectif",
+      "B": "Classification",
+      "C": "À retenir",
+      "D": "Le tokenizer ne “comprend” pas"
+    },
+    "correct_answer": "B",
+    "explanation": "Le passage associe « Classification » à cette définition.",
+    "passage_id": "P020",
+    "chunk_id": 157,
+    "method": "rule_based",
+    "source": "chapter 1 finalv.pdf",
+    "page": 19,
+    "source_text": "CHAPITRE \n1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n2012–2019 : Essor des réseaux profonds\nLes caractéristiques sont apprises à partir d’images annotées.\nVISION PAR ORDINATEUR · 2026–2027\n19 / 20\nAPPROCHE CLASSIQUE\nCaractéristiques conçues\nmanuellement.\nAPPROCHE PROFONDE\nCaractéristiques apprises \nautomatiquement.\nAPPLICATIONS\nClassification : AlexNet / ResNet • Détection : YOLO • Segmentation : \nU-Net\nPoint de vigilance : qualité des annotations, coût de calcul, biais et \nsurapprentissage."
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « transformer une image et en comprendre le contenu » ?",
+    "options": {
+      "A": "Deux notions complémentaires",
+      "B": "Le top-p (ou noyau)",
+      "C": "Une comparaison",
+      "D": "La température"
+    },
+    "correct_answer": "A",
+    "explanation": "Le passage associe « Deux notions complémentaires » à cette définition.",
+    "passage_id": "P023",
+    "chunk_id": 143,
+    "method": "rule_based",
+    "source": "chapter 1 finalv.pdf",
+    "page": 5,
+    "source_text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nTraitement d’images et vision artificielle\nDeux notions complémentaires : transformer une image et en comprendre le contenu\nANNÉE UNIVERSITAIRE 2026–2027\nTRAITEMENT D’IMAGES\nDiscipline de l’informatique et \ndes mathématiques appliquées\nqui étudie les images \nnumériques et leurs\ntransformations afin\nd’améliorer leur qualité ou d’en\nextraire des informations.\nEx. : filtrage, restauration, \ncontraste\nVISION ARTIFICIELLE\nBranche de l’intelligence\nartificielle qui permet à une\nmachine de traiter, d’analyser\net d’interpréter des images \nacquises pour reproduire\ncertaines fonctions de la vision \nhumaine.\nEx. : détecter et reconnaître\ndes objets\nLe traitement d’images prépare les données utilisées par la vision \nartificielle.\n5 / 20"
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « éclaircit | γ > 1 : assombrit » ?",
+    "options": {
+      "A": "Note",
+      "B": "Classification",
+      "C": "γ < 1",
+      "D": "pour atteindre p"
+    },
+    "correct_answer": "C",
+    "explanation": "Le passage associe « γ < 1 » à cette définition.",
+    "passage_id": "P025",
+    "chunk_id": 200,
+    "method": "rule_based",
+    "source": "chapter 2 complet.pdf",
+    "page": 42,
+    "source_text": "Opérateurs linéaires et non linéaires\nComparer les effets sur les intensités avant et après transformation.\nLinéaire ou affine\nNon linéaire\nf\ng\nRelation représentée par une droite\ng = af + b | Négatif : 255 − f\nModifie la luminosité ou le contraste.\nf\ng\nCourbes gamma (γ)\nγ < 1 : éclaircit | γ > 1 : assombrit\nL’effet dépend du niveau d’intensité.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n43 / 73"
+  },
+  {
+    "question": "Quel concept correspond à la définition suivante : « pixels par unité de longueur » ?",
+    "options": {
+      "A": "La température",
+      "B": "Le top-p (ou noyau)",
+      "C": "Résolution",
+      "D": "Comparer la qualité ET le coût"
+    },
+    "correct_answer": "C",
+    "explanation": "Le passage associe « Résolution » à cette définition.",
+    "passage_id": "P026",
+    "chunk_id": 179,
+    "method": "rule_based",
+    "source": "chapter 2 complet.pdf",
+    "page": 21,
+    "source_text": "Résolution : pixels par unité de longueur\nLa résolution relie la définition en pixels à la dimension physique sur un écran ou une impression.\nRésolution en ppp (ou ppi) = nombre de pixels ÷ longueur en pouces\n4 pixels par pouce\n8 pixels par pouce\nMême surface : 1 pouce × 1 pouce\nMême surface : 1 pouce × 1 pouce\n1 pouce = 2,54 cm\nDimension (cm) = (pixels ÷ ppp )× 2,54\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n22 / 73"
+  }
+]

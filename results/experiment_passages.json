@@ -1,0 +1,242 @@
+[
+  {
+    "passage_id": "P001",
+    "chunk_id": 20,
+    "source": "Chapitre3 complet.pdf",
+    "page": 20,
+    "word_count": 101,
+    "text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n20 / 46\nProduit de convolution\nDéfinition, noyau et calcul d’une nouvelle valeur de pixel\nSoit I une image numérique et h une fonction à valeurs réelles définie\nsur un voisinage [x₁, x₂] × [y₁, y₂].\nNoyau h[x,y]\n1\n1\n1\n1\n2\n1\n1\n1\n1\nExemple de voisinage\nLa fonction h est appelée noyau de convolution.\nChaque pixel de sortie résulte d’une somme de produits \nentre les coefficients du noyau et les pixels du voisinage.\nÀ retenir : norme du noyau • gestion des bords • retournement du noyau en convolution."
+  },
+  {
+    "passage_id": "P002",
+    "chunk_id": 27,
+    "source": "Chapitre3 complet.pdf",
+    "page": 27,
+    "word_count": 40,
+    "text": "Poivre et sel : comparaison des filtres\nLe résultat doit préserver les structures tout en retirant les points isolés.\nImage corrompue\nMoyenneur 3 × 3\nMédian 3 × 3\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n27 / 46"
+  },
+  {
+    "passage_id": "P003",
+    "chunk_id": 21,
+    "source": "Chapitre3 complet.pdf",
+    "page": 21,
+    "word_count": 94,
+    "text": "CHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n21 / 46\nProduit de convolution — Exercice\nCalcul sur une image 5 × 5 avec prolongement nul aux bords\nImage numérique I (5 × 5)\n2\n1\n0\n2\n3\n9\n5\n4\n2\n0\n2\n3\n4\n5\n6\n1\n2\n3\n1\n0\n0\n4\n4\n2\n8\nFiltre directionnel h (3 ×\n3)\n-1\n0\n1\n-1\n0\n1\n-1\n0\n1\nNoyau directionnel\nCalculer R = h * I en considérant que tous les pixels situés hors de l’image \nvalent 0."
+  },
+  {
+    "passage_id": "P004",
+    "chunk_id": 26,
+    "source": "Chapitre3 complet.pdf",
+    "page": 26,
+    "word_count": 59,
+    "text": "Exercice : calculer une médiane\nNeuf valeurs à trier avant de choisir la cinquième.\n14\n18\n20\n22\n255\n25\n25\n27\n32\nListe triée\n14, 18, 20, 22, 25,\n25, 27, 32, 255\nMédiane = 25\nLe pixel 255 devient 25, sans être remplacé par la moyenne.\nCHAPITRE 3\nDÉBRUITAGE ET RECONSTRUCTION\nProf. Houda Orchi\n26 / 46"
+  },
+  {
+    "passage_id": "P005",
+    "chunk_id": 75,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 26,
+    "word_count": 93,
+    "text": "CHAPITRE 4 · SÉANCE 3 · B — ÉVALUER UN TEXTE GÉNÉRÉ\nPartie B — Objectif de la section\n26\nLien › Commençons par la perplexité, qui n'a pas besoin de référence.\nComprendre qu'un texte généré n'a pas une seule « bonne réponse » : comment \nmesurer sa qualité ?\nVoir quatre outils : la perplexité (le modèle est-il surpris ?), BLEU et ROUGE \n(recouvrement de mots avec une référence), l'évaluation humaine et le « LLM-juge ».\nRetenir qu'aucune mesure ne suffit seule : elles se complètent, et chacune a ses angles \nmorts."
+  },
+  {
+    "passage_id": "P006",
+    "chunk_id": 64,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 18,
+    "word_count": 156,
+    "text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nFaisceau, tour 2 : le meilleur texte n'est pas celui du glouton\n18\nLien › Mettons maintenant toutes les stratégies côte à côte pour les comparer.\nChaque texte gardé reçoit ses 2 meilleures suites : cela fait 4 candidats. On garde les 2 meilleurs scores\n(en doré).\nCandidat\nCalcul du score\nScore\n« satisfaits . »\n−0,91 + (−1,20)\n−2,11\n« satisfaits de »\n−0,91 + (−1,39)\n−2,30\n« contents de »\n−1,41 + (−0,22)\n−1,63\n« contents . »\n−1,41 + (−2,30)\n−3,71\nProbabilités du tour 2 inventées pour l'exemple.\nLe glouton aurait écrit « satisfaits . » : score \n−2,11.\nLe faisceau trouve « contents de » : score \n−1,63, plus proche de 0.\nUn début moins probable a mené à une \nmeilleure suite.\nÀ retenir. Le faisceau cherche un texte plus probable dans son ensemble, sans garantie de trouver le \nmeilleur."
+  },
+  {
+    "passage_id": "P007",
+    "chunk_id": 60,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 14,
+    "word_count": 151,
+    "text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLe top-p (ou noyau) : s'adapter à la confiance du modèle\n14\nLien › Un autre problème : le modèle qui se répète. La pénalité s'en occupe.\nOn garde le plus petit groupe de mots dont le cumul \natteint p, puis on renormalise (Holtzman et al., 2020).\nMot\nProbabilité\nCumul\nsatisfaits\n0,404\n0,404\ncontents\n0,245\n0,649\nnombreux\n0,148\n0,797\npartis\n0,122\n0,919\nabsents\n0,081\n1,000\np = 0,9 : le cumul atteint 0,9 au 4e mot (0,919). On garde 4 \nmots et on divise par 0,919 : 0,44 ; 0,27 ; 0,16 ; 0,13.\nPourquoi c'est mieux que k fixe\nSi le modèle est sûr de lui, 1 ou 2 mots suffisent \npour atteindre p : on en garde peu. S’il hésite, il en \nfaut beaucoup plus. Le top-p s’adapte donc, alors \nque le top-k garde toujours k mots."
+  },
+  {
+    "passage_id": "P008",
+    "chunk_id": 135,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 79,
+    "word_count": 93,
+    "text": "T-1 et GPT-2. Rapports techniques OpenAI (sans identifiant arXiv)\n•\nLee et al. (2022) — Deduplicating Training Data Makes Language Models Better. ACL. arXiv:2107.06499\n•\nLoshchilov et Hutter (2019) — Decoupled Weight Decay Regularization (AdamW). ICLR. arXiv:1711.05101\n•\nRajbhandari et al. (2020) — ZeRO: Memory Optimizations Toward Training Trillion Parameter Models. arXiv:1910.02054\n•\nKaplan et al. (2020) — Scaling Laws for Neural Language Models. arXiv:2001.08361\n•\nHoffmann et al. (2022) — Training Compute-Optimal Large Language Models (Chinchilla). NeurIPS. arXiv:2203.15556\n•\nHendrycks et al. (2021) — Measuring Massive Multitask Language Understanding (MMLU). ICLR. arXiv:2009.03300"
+  },
+  {
+    "passage_id": "P009",
+    "chunk_id": 118,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 63,
+    "word_count": 77,
+    "text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 3\n63\nQue garde la recherche en faisceau, de largeur W, à chaque tour ?\na) W textes candidats en parallèle, classés selon leur log-probabilité cumulée\nb) Un seul texte, celui dont le dernier mot est le plus probable à ce tour de recherche\nc) Les W mots les plus probables, sans aucune mémoire des mots précédents\nd) W textes tirés au hasard, pour augmenter la diversité des résultats"
+  },
+  {
+    "passage_id": "P010",
+    "chunk_id": 58,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 12,
+    "word_count": 92,
+    "text": "CHAPITRE 4 · SÉANCE 3 · A — CHOISIR LE MOT SUIVANT\nLa température : son effet sur les probabilités\n12\nLien › La température ne supprime aucun mot ; les filtres, eux, en éliminent.\nPour chaque mot, il y a trois barres : T = \n0,5 (foncée), T = 1 (dorée) et T = 2 \n(rouge). Plus une barre est haute, plus le \nmot est probable.\nQuand T monte, les mots rares gagnent, le \nmot de tête perd : la répartition s'aplatit.\nPlus T est petit, plus le premier mot domine."
+  },
+  {
+    "passage_id": "P011",
+    "chunk_id": 124,
+    "source": "Chapitre4_Seance3_Generation_Pretraining_LLM_FINAL.pdf",
+    "page": 69,
+    "word_count": 69,
+    "text": "CHAPITRE 4 · SÉANCE 3 · QCM\nQuestion 6\n69\nPourquoi n'a-t-on pas besoin d'étiqueter les données pour pré-entraîner un \nLLM ?\na) Parce que les étiquettes sont ajoutées automatiquement par les GPU\nb) Parce que le mot suivant, dans le texte lui-même, sert de réponse\nc) Parce que les données d'entraînement sont toujours des questions-réponses\nd) Parce que le modèle apprend d'abord sur des images avant les mots"
+  },
+  {
+    "passage_id": "P012",
+    "chunk_id": 244,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 14,
+    "word_count": 85,
+    "text": "07 • STRATÉGIE 3\nFine-tuning complet ou partiel ?\nGeler certaines couches réduit le nombre de paramètres ajustés, mais limite aussi les parties du modèle qui peuvent évoluer.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n17\nCOMPLET\n•Tous les paramètres du modèle sont entraînables.\n•Potentiel d’adaptation plus large.\n•Coût et risque de surapprentissage généralement plus \nélevés.\nPARTIEL\n•Certaines couches restent gelées.\n•Compromis entre flexibilité et coût.\n•Les couches choisies doivent être justifiées et vérifiées.\nToujours recharger le checkpoint initial avant chaque expérience comparative."
+  },
+  {
+    "passage_id": "P013",
+    "chunk_id": 232,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 2,
+    "word_count": 94,
+    "text": "01 • CADRAGE\nLe vrai problème du TP\nNous ne comparons pas seulement des scores : nous comparons des stratégies d’apprentissage.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n03\nTÂCHE\n•Identifier le sentiment d’une critique.\n•Entrée : texte.\n•Sortie : positif ou négatif.\nMODÈLE\n•Un modèle a déjà appris des régularités \nlinguistiques.\n•Comment le rendre utile pour cette tâche ?\nDÉCISION\n•Aucun entraînement ?\n•Tête seule ?\n•Poids complets ou partiels ?\nHypothèse à tester : plus de paramètres entraînés peut améliorer l’adaptation, mais augmente le coût et le risque de \nsurapprentissage."
+  },
+  {
+    "passage_id": "P014",
+    "chunk_id": 231,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 1,
+    "word_count": 57,
+    "text": "IA GÉNÉRATIVE TEXTUELLE • 5º IADATA\nAdapter un modèle\npré-entraîné à une tâche\nInférence • Linear probing • Fine-tuning • LoRA\nCours préparatoire au TP : comprendre les stratégies,\nconcevoir une expérience et interpréter les résultats.\nDATA\nMODEL\nTRAIN\nEVALUATE\nComprendre → Expérimenter → Comparer → Justifier\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n01"
+  },
+  {
+    "passage_id": "P015",
+    "chunk_id": 233,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 3,
+    "word_count": 88,
+    "text": "02 • LA TÂCHE\nUne classification de sentiment\nLe jeu de données Rotten Tomatoes associe une critique de film à une étiquette de sentiment.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n04\nINPUT\n“The story was brilliant \nand moving.”\nCLASSIFIER\np(label | text)\nPOSITIVE\nlabel = 1\nNEGATIVE\nlabel = 0\nObjectif : prédire la bonne classe sur des critiques jamais utilisées pour ajuster le modèle.\nAttention : classification de texte ≠ génération de texte. Le modèle du TP produit des étiquettes, pas une critique rédigée."
+  },
+  {
+    "passage_id": "P016",
+    "chunk_id": 237,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 7,
+    "word_count": 98,
+    "text": "03 • ARCHITECTURE\nTokens, identifiants et représentations\nLe tokenizer ne “comprend” pas : il segmente et convertit le texte en identifiants numériques.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n08\nTEXTE\nI love this movie!\nTOKENS / IDS\nI\n100\nlove\n756\nthis\n42\nmovie\n3185\n!\n328\nEMBEDDING\n•Vecteur numérique associé à un \ntoken.\n•Au départ, représentation non \ncontextualisée.\nLAST_HIDDEN_STATE\n•Représentations contextualisées \naprès les couches Transformer.\n•Dans le TP, ce sont ces vecteurs \nqui sont affichés.\nNote : les IDs ci-dessus sont illustratifs. Les vrais IDs dépendent du tokenizer chargé et des tokens spéciaux ajoutés."
+  },
+  {
+    "passage_id": "P017",
+    "chunk_id": 238,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 8,
+    "word_count": 83,
+    "text": "04 • DONNÉES\nSéparer les données pour apprendre et vérifier\nLa séparation des données fait partie du protocole expérimental, pas d’un détail d’implémentation.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n09\nTRAIN\n•Ajuster les paramètres du modèle.\n•Utilisé pendant l’optimisation.\nVALIDATION\n•Comparer les configurations.\n•Choisir les hyperparamètres / early \nstopping.\nTEST\n•Estimation finale sur des données non \nutilisées pour le choix.\n•À préserver jusqu’à la fin.\nFuite de données = utiliser indirectement l’information du test pour prendre des décisions de conception."
+  },
+  {
+    "passage_id": "P018",
+    "chunk_id": 247,
+    "source": "Cours_TP_LLM_Adaptation_Modeles_Preentraines.pdf",
+    "page": 17,
+    "word_count": 107,
+    "text": "10 • PROTOCOLE\nComment comparer sans fausser l’expérience ?\nUne comparaison est informative lorsque la stratégie est la variable principale, pas une combinaison de changements non contrôlés.\nIA GÉNÉRATIVE TEXTUELLE • COURS ASSOCIÉ AU TP LLM\n21\nCONSTANT À CONTRÔLER\n•Même découpage train / validation / test.\n•Même définition des labels.\n•Mêmes métriques et même protocole d’évaluation.\n•Configuration et checkpoint initial documentés.\n•Graines aléatoires fixées si possible.\nVARIABLES À OBSERVER\n•Nombre de paramètres entraînables.\n•Durée d’entraînement / inférence.\n•Performance validation puis test.\n•Évolution de la loss.\n•Types d’erreurs et robustesse.\nComparer la qualité ET le coût : le meilleur score n’est pas toujours la meilleure solution d’ingénierie."
+  },
+  {
+    "passage_id": "P019",
+    "chunk_id": 139,
+    "source": "chapter 1 finalv.pdf",
+    "page": 1,
+    "word_count": 40,
+    "text": "“If we want machines to think, we need to teach them to see.” — Fei-Fei Li\nVision par Ordinateur\nDES IMAGES AUX CONNAISSANCES\nProf. Houda Orchi\n· Enseignante-chercheuse · 2026–2027\nLA VISION AU SERVICE D’UN MONDE INTELLIGENT\n1 / 20"
+  },
+  {
+    "passage_id": "P020",
+    "chunk_id": 157,
+    "source": "chapter 1 finalv.pdf",
+    "page": 19,
+    "word_count": 68,
+    "text": "CHAPITRE \n1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n2012–2019 : Essor des réseaux profonds\nLes caractéristiques sont apprises à partir d’images annotées.\nVISION PAR ORDINATEUR · 2026–2027\n19 / 20\nAPPROCHE CLASSIQUE\nCaractéristiques conçues\nmanuellement.\nAPPROCHE PROFONDE\nCaractéristiques apprises \nautomatiquement.\nAPPLICATIONS\nClassification : AlexNet / ResNet • Détection : YOLO • Segmentation : \nU-Net\nPoint de vigilance : qualité des annotations, coût de calcul, biais et \nsurapprentissage."
+  },
+  {
+    "passage_id": "P021",
+    "chunk_id": 146,
+    "source": "chapter 1 finalv.pdf",
+    "page": 8,
+    "word_count": 71,
+    "text": "CHAPITRE \n1\nINTRODUCTION\nProf. Houda Orchi\nLes opérations de Traitement d’ima— 2/2\nExtraction, description et reconnaissance du contenu\nVISION PAR ORDINATEUR · 2026–2027\n8 / 20\nReconstruction 3D\nEstimer la géométrie spatiale \nd’une scène.\nSortie : Modèle 3D\nReprésentation\nDécrire couleur, texture et \nforme.\nSortie : Caractéristiques\nAnalyse\nCalculer des mesures à partir \ndes pixels.\nSortie : Statistiques et mesures\nReconnaissance\nIdentifier et interpréter le \ncontenu.\nSortie : Classe ou décision"
+  },
+  {
+    "passage_id": "P022",
+    "chunk_id": 153,
+    "source": "chapter 1 finalv.pdf",
+    "page": 15,
+    "word_count": 80,
+    "text": "CHAPITRE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\n16 / 20\nANNÉE UNIVERSITAIRE 2026–2027\nCHAPITR\nE 1\nHISTOIRE DE LA VISION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n15 / 20\nDes caractéristiques conçues aux représentations apprises\n2004–2006\nDescripteurs\nSIFT (2004), \nHOG (2005) et \nSURF (2006).\n2012\nAlexNet\nTournant\ndu\ndeep\nlearning sur\nImageNet.\n2015–2016\nU-Net / YOLO\nSegmentation\nbiomédicale\net\ndétection\nrapide.\n2020–2023\nViT / CLIP / \nSAM\nTransformers, \nimage–texte et \nsegmentation\nguidée.\nFrise historique : 2000–2023"
+  },
+  {
+    "passage_id": "P023",
+    "chunk_id": 143,
+    "source": "chapter 1 finalv.pdf",
+    "page": 5,
+    "word_count": 105,
+    "text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nTraitement d’images et vision artificielle\nDeux notions complémentaires : transformer une image et en comprendre le contenu\nANNÉE UNIVERSITAIRE 2026–2027\nTRAITEMENT D’IMAGES\nDiscipline de l’informatique et \ndes mathématiques appliquées\nqui étudie les images \nnumériques et leurs\ntransformations afin\nd’améliorer leur qualité ou d’en\nextraire des informations.\nEx. : filtrage, restauration, \ncontraste\nVISION ARTIFICIELLE\nBranche de l’intelligence\nartificielle qui permet à une\nmachine de traiter, d’analyser\net d’interpréter des images \nacquises pour reproduire\ncertaines fonctions de la vision \nhumaine.\nEx. : détecter et reconnaître\ndes objets\nLe traitement d’images prépare les données utilisées par la vision \nartificielle.\n5 / 20"
+  },
+  {
+    "passage_id": "P024",
+    "chunk_id": 147,
+    "source": "chapter 1 finalv.pdf",
+    "page": 9,
+    "word_count": 97,
+    "text": "CHAPITRE 1\nINTRODUCTION\nProf. Houda Orchi\nDe l’image à la décision\nUne chaîne de traitement illustrée par un véhicule autonome\n10 / 20\n01\nACQUISITION\nCaméra ou \nscanner\n›\n02\nPRÉTRAITEMEN\nT\nDébruiter et \naméliorer le \ncontraste\n›\n03\nANALYSE\nExtraire objets\net \ncaractéristique\ns\n›\n04\nINTERPRÉTATI\nON\nClasser ou\nlocaliser\n›\n05\nDÉCISION\nAlerte ou \naction\nLa caméra observe la route → un piéton est détecté → le système décide de \nfreiner.\nANNÉE UNIVERSITAIRE 2026–2027\nEXEMPLE · VÉHICULE AUTONOME\n.\nCHAPITR\nE 1\nINTRODUCTION\nProf. Houda Orchi\nVISION PAR ORDINATEUR • 2026–2027\n10 / 20"
+  },
+  {
+    "passage_id": "P025",
+    "chunk_id": 200,
+    "source": "chapter 2 complet.pdf",
+    "page": 42,
+    "word_count": 76,
+    "text": "Opérateurs linéaires et non linéaires\nComparer les effets sur les intensités avant et après transformation.\nLinéaire ou affine\nNon linéaire\nf\ng\nRelation représentée par une droite\ng = af + b | Négatif : 255 − f\nModifie la luminosité ou le contraste.\nf\ng\nCourbes gamma (γ)\nγ < 1 : éclaircit | γ > 1 : assombrit\nL’effet dépend du niveau d’intensité.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n43 / 73"
+  },
+  {
+    "passage_id": "P026",
+    "chunk_id": 179,
+    "source": "chapter 2 complet.pdf",
+    "page": 21,
+    "word_count": 85,
+    "text": "Résolution : pixels par unité de longueur\nLa résolution relie la définition en pixels à la dimension physique sur un écran ou une impression.\nRésolution en ppp (ou ppi) = nombre de pixels ÷ longueur en pouces\n4 pixels par pouce\n8 pixels par pouce\nMême surface : 1 pouce × 1 pouce\nMême surface : 1 pouce × 1 pouce\n1 pouce = 2,54 cm\nDimension (cm) = (pixels ÷ ppp )× 2,54\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n22 / 73"
+  },
+  {
+    "passage_id": "P027",
+    "chunk_id": 217,
+    "source": "chapter 2 complet.pdf",
+    "page": 59,
+    "word_count": 54,
+    "text": "Rotation autour de l’origine\nRotation d’angle θ\nChaque point tourne autour de l’origine du \nrepère.\nUn angle positif est antihoraire dans un \nrepère cartésien classique.\nx′ = x cos θ − y sin θ\ny′ = x sin θ + y cos θ\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n60 / 73"
+  },
+  {
+    "passage_id": "P028",
+    "chunk_id": 160,
+    "source": "chapter 2 complet.pdf",
+    "page": 2,
+    "word_count": 30,
+    "text": "Caméra sténopé : projection 3D → 2D\nComprendre comment la géométrie d’une scène détermine sa projection sur le capteur\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n02 / 73"
+  },
+  {
+    "passage_id": "P029",
+    "chunk_id": 214,
+    "source": "chapter 2 complet.pdf",
+    "page": 56,
+    "word_count": 86,
+    "text": "Seuil fixe\nT choisi avant l’analyse\nMême valeur T sur \ntoute l’image\nUtile si : Éclairage\nstable\nOtsu\nSeuil global calculé\nMinimise la dispersion \nintra-classes\nUtile si : Histogramme\navec groupes séparables\nAdaptatif\nT calculé localement\nMoyenne/gaussienne\ndu voisinage − C\nUtile si : Illumination \nnon uniforme\nOtsu ne corrige pas à lui seul un éclairage spatialement variable.\nChoisir un seuil : fixe, Otsu ou adaptatif\nTrois méthodes pour convertir une image en masque binaire\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n57 / 73"
+  },
+  {
+    "passage_id": "P030",
+    "chunk_id": 171,
+    "source": "chapter 2 complet.pdf",
+    "page": 13,
+    "word_count": 46,
+    "text": "Échantillonnage spatial : effet sur une photo\nÉchantillonnage : trois densités\nDétails de référence\n96 × 96 échantillons\n24 × 24 échantillons\nRéduire la définition supprime des détails ; avant réduction, filtrer pour limiter \nl’aliasing.\nCHAPITRE 2\nACQUISITION ET PRÉTRAITEMENT\nProf. Houda Orchi\n14 / 73"
+  }
+]

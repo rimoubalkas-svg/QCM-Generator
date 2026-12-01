@@ -1,0 +1,38 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# AI model caches
+AI-Cache/
+.cache/
+models/
+
+# Original course documents and extracted texts
+data/raw/
+data/processed/
+
+# Private evaluation files
+results/human_review/
+results/AI_preliminary_QCM_review.csv
+results/error_review.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Additional files not intended for GitHub
+results/human_evaluation.csv
+results/article_draft.pdf
+notebooks/projet_11_qcm.ipynb
+notebooks/projet_11_qcm_executed.ipynb

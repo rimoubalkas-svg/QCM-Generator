@@ -1,0 +1,123 @@
+{
+  "project": "TALN - Generation de QCM",
+  "source_documents": 5,
+  "experimental_passages": 30,
+  "llm_generated_qcms": 60,
+  "baseline_generated_qcms": 13,
+  "baseline_coverage_percent": 43.33,
+  "full_llm_comparison": {
+    "original": {
+      "total": 30,
+      "accepted": 4,
+      "rejected": 26,
+      "acceptance_rate": 13.33,
+      "rejection_rate": 86.67
+    },
+    "improved": {
+      "total": 30,
+      "accepted": 1,
+      "rejected": 29,
+      "acceptance_rate": 3.33,
+      "rejection_rate": 96.67
+    }
+  },
+  "shared_comparison": {
+    "rule_based": {
+      "total": 13,
+      "accepted": 4,
+      "rejected": 9,
+      "acceptance_rate": 30.77,
+      "rejection_rate": 69.23
+    },
+    "original": {
+      "total": 13,
+      "accepted": 2,
+      "rejected": 11,
+      "acceptance_rate": 15.38,
+      "rejection_rate": 84.62
+    },
+    "improved": {
+      "total": 13,
+      "accepted": 0,
+      "rejected": 13,
+      "acceptance_rate": 0.0,
+      "rejection_rate": 100.0
+    }
+  },
+  "ablation_results": [
+    {
+      "method": "improved",
+      "configuration": "full",
+      "total": 30,
+      "accepted": 1,
+      "rejected": 29,
+      "acceptance_rate": 3.33,
+      "rejection_rate": 96.67
+    },
+    {
+      "method": "improved",
+      "configuration": "lower_confidence",
+      "total": 30,
+      "accepted": 1,
+      "rejected": 29,
+      "acceptance_rate": 3.33,
+      "rejection_rate": 96.67
+    },
+    {
+      "method": "improved",
+      "configuration": "without_confidence",
+      "total": 30,
+      "accepted": 1,
+      "rejected": 29,
+      "acceptance_rate": 3.33,
+      "rejection_rate": 96.67
+    },
+    {
+      "method": "improved",
+      "configuration": "without_distractor_check",
+      "total": 30,
+      "accepted": 1,
+      "rejected": 29,
+      "acceptance_rate": 3.33,
+      "rejection_rate": 96.67
+    },
+    {
+      "method": "original",
+      "configuration": "full",
+      "total": 30,
+      "accepted": 4,
+      "rejected": 26,
+      "acceptance_rate": 13.33,
+      "rejection_rate": 86.67
+    },
+    {
+      "method": "original",
+      "configuration": "lower_confidence",
+      "total": 30,
+      "accepted": 4,
+      "rejected": 26,
+      "acceptance_rate": 13.33,
+      "rejection_rate": 86.67
+    },
+    {
+      "method": "original",
+      "configuration": "without_confidence",
+      "total": 30,
+      "accepted": 5,
+      "rejected": 25,
+      "acceptance_rate": 16.67,
+      "rejection_rate": 83.33
+    },
+    {
+      "method": "original",
+      "configuration": "without_distractor_check",
+      "total": 30,
+      "accepted": 5,
+      "rejected": 25,
+      "acceptance_rate": 16.67,
+      "rejection_rate": 83.33
+    }
+  ],
+  "human_evaluation": "PENDING",
+  "interpretation_warning": "Automatic rejection rates are not factual accuracy measurements. Human evaluation is required."
+}
